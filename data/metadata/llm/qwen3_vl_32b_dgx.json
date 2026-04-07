@@ -1,0 +1,2385 @@
+{
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_0": {
+    "summary": "The document chunk includes a timestamp and model information, followed by a date and the name of an AI industry integration unit in Korea, AICA 인공지능산업융합사업단.",
+    "category": "overview",
+    "entities": [
+      "Qwen/Qwen3-VL-30B-A3B-Instruct",
+      "AICA 인공지능산업융합사업단",
+      "2025. 06."
+    ],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_1": {
+    "summary": "문서의 주요 섹션 목록을 보여주며, 개요, 배경 및 필요성, 사업 범위, 기대 효과를 포함하고 있다.",
+    "category": "overview",
+    "entities": [],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_2": {
+    "summary": "문서의 목차 일부로, 추진 체계, 추진 역할, 추진 일정에 대한 내용이 페이지 번호와 함께 나열되어 있다.",
+    "category": "overview",
+    "entities": [],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_3": {
+    "summary": "문서의 목차를 보여주며, 사업 내용, 요구사항 정의 및 목록, 상세 요구사항 등의 섹션을 포함하고 있습니다.",
+    "category": "overview",
+    "entities": [],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_4": {
+    "summary": "문서의 제안서 관련 항목 목록을 보여주며, 제안서의 효력, 작성, 목차, 안내사항, 기타사항 등에 대한 페이지 번호를 포함하고 있다.",
+    "category": "guide",
+    "entities": [],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_5": {
+    "summary": "AI 데이터센터 서비스 빌링시스템 구축 사업의 주요 정보를 포함하며, 사업 기간은 계약일부터 2025년 12월 12일까지이며, 예산은 370,000,000원(부가세 포함)이다. 사업자는 일반경쟁을 통해 협상에 의해 선정된다.",
+    "category": "overview",
+    "entities": [
+      "AI 데이터센터 서비스",
+      "빌링시스템",
+      "계약일",
+      "2025. 12. 12.",
+      "370,000,000원",
+      "부가세 포함",
+      "일반경쟁",
+      "협상에 의한 계약체결"
+    ],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_6": {
+    "summary": "AI 데이터센터 서비스 운영에서 자원 관리, 모니터링, 과금 관리의 수동 처리로 인한 비효율성 문제를 해결하기 위해 빌링시스템 구축이 필요하며, 이를 통해 운영 효율성과 서비스 품질 개선이 요구된다.",
+    "category": "overview",
+    "entities": [
+      "AI 데이터센터 서비스",
+      "국내 AI기업",
+      "컴퓨팅 자원",
+      "자원현황",
+      "모니터링",
+      "이용자 현황",
+      "공고신청",
+      "사업종료",
+      "성과보고서",
+      "빌링시스템"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_7": {
+    "summary": "빌링시스템의 주요 기능은 과금, 모니터링, 사업관리로 구성되며, 사용자 및 관리자 기능으로 나뉘며, NHN 클라우드 API 연계 및 커스터마이징이 필요하고, 사업관리에는 공고, 신청, 성과관리 기능이 포함되어야 한다.",
+    "category": "specification",
+    "entities": [
+      "빌링시스템",
+      "과금",
+      "모니터링",
+      "사업관리",
+      "NHN 클라우드 API",
+      "커스터마이징",
+      "공고",
+      "신청",
+      "성과관리",
+      "사용자 기능"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_8": {
+    "summary": "이 문서는 사용자 및 관리자 기능, 정보연계(API), 시스템 구성에 대한 개요를 제공하며, 빌링시스템과 NHN Cloud 간의 연동 구조를 설명한다.",
+    "category": "overview",
+    "entities": [
+      "사용자 기능",
+      "관리자 기능",
+      "정보연계 (API)",
+      "시스템 구성",
+      "빌링시스템",
+      "NHN Cloud",
+      "CSP 자원 정보 연동",
+      "모니터링",
+      "공고신청",
+      "자료실이용"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_9": {
+    "summary": "The document outlines the detailed functional scope for both user and administrator roles, including features such as resource usage, billing, monitoring, application submission, contract management, performance reporting, and resource adjustment review. It notes that the development scope may change during the implementation process.",
+    "category": "specification",
+    "entities": [
+      "자원이용 및 과금",
+      "모니터링",
+      "공고신청",
+      "협약서제출",
+      "성과제출",
+      "자원조정심의제출",
+      "자료실 이용",
+      "과금관리",
+      "공고관리",
+      "협약관리"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_10": {
+    "summary": "이 문서는 AI 데이터센터 서비스 빌링시스템의 사용자 계층을 설명하며, AI 기업(이용자)과 AICA(관리자)를 포함한다.",
+    "category": "overview",
+    "entities": [
+      "사용자 계층",
+      "AI 기업",
+      "AICA",
+      "AI 데이터센터 서비스",
+      "빌링시스템"
+    ],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_11": {
+    "summary": "문서는 이용 및 과금, 모니터링, 공고신청, 협약서제출, 성과제출, 자원조정심의제출, 자료실이용 등의 서비스 항목과 관련된 기능 목록을 제공합니다. 각 항목은 해당 서비스의 주요 작업을 나열하고 있습니다.",
+    "category": "overview",
+    "entities": [
+      "이용및과금",
+      "청구서 확인",
+      "요금납부",
+      "크레딧 조회",
+      "한별신청",
+      "모니터링",
+      "내차원 정보 조회",
+      "차원 사용량 조회",
+      "공고신청",
+      "협약서제출"
+    ],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_12": {
+    "summary": "문서는 과금관리, 모니터링, 공고관리, 협약관리, 성과관리, 자원조정심의관리, 자료실관리 등의 시스템 기능을 나열하며, API 서비스 및 NHN 클라우드 기반 컴퓨팅 자원 제공을 포함하고 있다.",
+    "category": "overview",
+    "entities": [
+      "과금관리",
+      "모니터링",
+      "공고관리",
+      "협약관리",
+      "성과관리",
+      "자원조정심의관리",
+      "자료실관리",
+      "API 서비스",
+      "컴퓨팅 자원 제공",
+      "NHN 클라우드"
+    ],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_13": {
+    "summary": "인공지능 데이터센터 빌링시스템의 구축을 통해 과금 자동화, 컴퓨팅 자원 관리 효율성 향상, 서비스 접근성 개선 및 이용자 이력 관리의 효율화를 목표로 한다.",
+    "category": "overview",
+    "entities": [
+      "인공지능 데이터센터",
+      "빌링시스템",
+      "과금 산정 자동화",
+      "컴퓨팅 자원 관리",
+      "서비스 이용률 향상",
+      "이용자 신청접수",
+      "성과등록",
+      "이용자 이력 관리",
+      "운영 효율성 증대",
+      "편의성 증대"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_14": {
+    "summary": "광주광역시의 인공지능산업융합사업단이 발주하는 프로젝트 구조를 나타내며, 이용자, 용역사, 클라우드서비스 사업자 간의 관계를 포함한다.",
+    "category": "overview",
+    "entities": [
+      "광주광역시",
+      "인공지능산업융합사업단",
+      "이용자",
+      "용역사",
+      "클라우드서비스 사업자"
+    ],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_15": {
+    "summary": "이 문서는 인공지능산업융합사업단의 사업 수행을 위한 각 기관의 역할과 책임을 정리한 것으로, 지자체, 발주처, 용역사, 클라우드 서비스 사업자 간의 역할 분담을 명시하고 있다.",
+    "category": "overview",
+    "entities": [
+      "광주광역시",
+      "인공지능산업융합사업단",
+      "조달청",
+      "NHN클라우드",
+      "시스템 구축",
+      "데이터 이관",
+      "시스템 운영 교육",
+      "클라우드 서비스",
+      "API",
+      "모니터링"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_16": {
+    "summary": "문서는 빌링시스템의 요구사항 분석, 설계, 구축, 테스트 단계별 진행 일정을 M, M+1, M+2, M+3 기간에 따라 정리한 프로젝트 계획표를 보여주며, 일정은 추진 과정에서 변경될 수 있음을 명시하고 있다.",
+    "category": "overview",
+    "entities": [
+      "요구사항 분석",
+      "시스템 설계",
+      "운영 환경 구축",
+      "빌링시스템",
+      "시스템 구축",
+      "테스트",
+      "시스템 오픈"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_17": {
+    "summary": "AI 데이터센터 서비스를 위한 빌링시스템 구축 및 과금·모니터링, 사업관리 기능 제공에 대한 요구사항을 설명하며, 자원 할당, 과금산정, 대시보드, 이력관리, 사업관리 기능 등을 포함한다.",
+    "category": "specification",
+    "entities": [
+      "빌링시스템",
+      "AI 데이터센터 서비스",
+      "과금관리",
+      "모니터링",
+      "사업관리",
+      "NHN 클라우드 API",
+      "대시보드",
+      "자원활용 기반 과금",
+      "로그DB",
+      "모집공고"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_18": {
+    "summary": "이용자는 신청한 자원의 과금 정보를 직접 확인하고, 과금 납부, 청구서 조회, 환불 신청 등의 기능을 이용할 수 있도록 설계되어 있습니다.",
+    "category": "guide",
+    "entities": [
+      "자원",
+      "과금정보",
+      "과금납부 신청",
+      "청구서",
+      "환불 신청"
+    ],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_19": {
+    "summary": "문서는 모니터링, 공고신청 및 협약신청, 과금납부, 성과보고서 제출 등의 기능을 제공하는 시스템 설계를 설명합니다. 각 기능은 사용자가 직접 자원 정보를 확인하고, 신청 및 제출 작업을 수행할 수 있도록 설계되었습니다.",
+    "category": "specification",
+    "entities": [
+      "모니터링",
+      "자원 정보",
+      "사용률",
+      "모집공고",
+      "신청",
+      "선정결과",
+      "협약 신청",
+      "청구서",
+      "납부서류",
+      "크레딧조회"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_20": {
+    "summary": "문서는 관리자용 시스템의 다양한 기능을 설명하며, 과금 관리, 모니터링, 공고 및 협약 관리, 성과관리 등을 포함한 전반적인 운영 기능을 제공하도록 설계되었다고 언급한다.",
+    "category": "specification",
+    "entities": [
+      "청구서발행",
+      "납부관리",
+      "환불관리",
+      "과금통계관리",
+      "모니터링 대시보드",
+      "공고등록",
+      "접수관리",
+      "선정평가처리",
+      "협약요청",
+      "성과보고서"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_21": {
+    "summary": "문서는 목표시스템의 요구사항을 분류하여 각각의 설명과 요구사항 수를 제시하며, 총 46개의 요구사항이 포함되어 있음을 나타낸다. 요구사항은 기능, 장비구성, 성능, 데이터, 인터페이스, 테스트, 보안, 품질, 제약사항, 프로젝트 관리 및 지원 요구사항으로 구성된다.",
+    "category": "specification",
+    "entities": [
+      "목표시스템",
+      "SFR (System Function Requirement)",
+      "ECR (Equipment Composition Requirement)",
+      "PER (Performance Requirement)",
+      "DAR (Data Requirement)",
+      "INR (Interface Requirement)",
+      "TER (Test Requirement)",
+      "SER (Security Requirement)",
+      "QUR (Quality Requirement)",
+      "PMR (Project Management Requirement)"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_22": {
+    "summary": "시스템 요구사항 목록을 포함한 문서 조각으로, 기능 요구사항(SFR), 장비구성 요구사항(ECR), 성능 요구사항(PER), 데이터 요구사항(DAR) 등 다양한 요구사항 분류와 고유번호, 요구사항 명이 나열되어 있다.",
+    "category": "specification",
+    "entities": [
+      "목표시스템 기능 요구사항 (SFR)",
+      "목표시스템 장비구성 요구사항 (ECR)",
+      "성능요구사항 (PER)",
+      "데이터 요구사항 (DAR)",
+      "과금 관련 기능",
+      "모니터링 관련 기능",
+      "공고 관련 기능",
+      "협약 관련 기능",
+      "성과 관련 기능",
+      "자원조정심의 관련 기능"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_23": {
+    "summary": "이 문서는 웹사이트 UI, 시스템 인터페이스, 보안, 품질, 프로젝트 관리 및 지원 요구사항을 포함한 다양한 요구사항을 정리한 목록입니다. 각 요구사항은 고유한 식별자와 함께 분류되어 있습니다.",
+    "category": "specification",
+    "entities": [
+      "인터페이스 요구사항 (INR)",
+      "테스트 요구사항 (TER)",
+      "보안 요구사항 (SER)",
+      "품질 요구사항 (QUR)",
+      "제약사항 (COR)",
+      "프로젝트 관리 요구사항 (PMR)",
+      "프로젝트 지원 요구사항 (PSR)",
+      "웹사이트 UI 구성",
+      "운영환경 테스트",
+      "원격지 개발 보안"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_24": {
+    "summary": "이 문서는 목표시스템의 일반 요건 사항에 대한 기능 요구사항을 정의하며, 요구사항 번호 SFR-001에 해당한다.",
+    "category": "specification",
+    "entities": [
+      "목표시스템",
+      "요구사항번호",
+      "SFR-001",
+      "요구사항 명",
+      "요구사항 분류",
+      "기능 요구사항"
+    ],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_25": {
+    "summary": "인공지능 데이터센터 서비스의 운영관리를 위한 기능 요구사항을 정의하며, 과금관리, 모니터링, SSO연계, 사업관리 등 주요 기능과 UI/UX, 개인정보보호, 확장성 등의 공통 구현 기준을 포함한다.",
+    "category": "specification",
+    "entities": [
+      "인공지능 데이터센터 서비스",
+      "NHN 클라우드",
+      "SSO 연계",
+      "과금관리",
+      "모니터링",
+      "웹 표준 기반 클라우드 관리 포탈",
+      "회원가입 및 로그인 기능",
+      "개인정보보호법",
+      "API 연동",
+      "대시보드"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_26": {
+    "summary": "문서는 포탈 시스템의 기능 요구사항을 설명하며, 이력 조회, 데이터 다운로드, 브라우저 호환성, 권한 기반 접근 제어, 이용자 행위 기록 보관, 일관된 메뉴 구성, 장비 제안 등을 포함한다.",
+    "category": "specification",
+    "entities": [
+      "이력 조회 기능",
+      "달력 형식 연도·월·일 선택",
+      "기간 설정",
+      "엑셀 및 PDF 다운로드",
+      "Edge, Chrome 브라우저",
+      "이용자 그룹·권한",
+      "메뉴 및 화면 구성 차별화",
+      "리소스 접근 제어",
+      "이용자 행위 기록 보관",
+      "사업수행계획서"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_27": {
+    "summary": "과금 관련 관리자 기능 요구사항을 정의한 문서로, 청구서 발행, 납부 검토, 크레딧 관리, 환불 처리 등의 기능 요구사항을 포함하고 있다.",
+    "category": "specification",
+    "entities": [
+      "청구서 발행",
+      "납부검토",
+      "크레딧 관리",
+      "환불처리",
+      "이용자 알림 기능",
+      "이체 영수증 확인",
+      "자동 부여",
+      "자동 차감",
+      "할인정책",
+      "기관별 자원타입"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_28": {
+    "summary": "문서는 과금 관련 이용자 기능 및 모니터링 관련 관리자 기능 요구사항을 정의하며, 청구서 확인, 납부서류 제출, 크레딧 조회, 환불 신청, 자원 할당 정보 조회, 사용량 조회, 과금 현황 조회, 모니터링 대시보드 제공 등의 기능을 포함한다.",
+    "category": "specification",
+    "entities": [
+      "청구서 확인",
+      "납부서류 제출",
+      "크레딧 조회",
+      "환불 신청",
+      "자원 할당 정보 조회",
+      "자원 사용량 조회",
+      "과금 현황 조회",
+      "모니터링 대시보드",
+      "AICA",
+      "Excel 출력"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_29": {
+    "summary": "문서는 AI 데이터센터 서비스의 모니터링 관련 이용자 기능 요구사항을 정의하며, 자원정보 조회, 신청정보 관리, 기업부담금 납부 현황, 통계 데이터 시각화 및 출력 기능, 이력관리, 데이터 마이그레이션 등을 포함한다.",
+    "category": "specification",
+    "entities": [
+      "AI 데이터센터 서비스",
+      "자원정보",
+      "신청 정보",
+      "기업부담금납부 현황",
+      "로그DB",
+      "통계 데이터",
+      "시각화 그래프",
+      "Excel, PDF 출력",
+      "이력관리",
+      "빌링시스템"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_30": {
+    "summary": "이 문서는 이용자에게 제공되는 자원할당정보 및 자원사용량 조회 기능에 대한 요구사항을 설명하며, 이용자 본인의 정보만 조회 가능하도록 제한하는 점을 명시하고 있습니다. 산출물로는 요구사항정의서, 프로그램 명세서 등이 포함됩니다.",
+    "category": "specification",
+    "entities": [
+      "자원할당정보조회",
+      "자원사용량조회",
+      "가속기",
+      "스토리지",
+      "이용자",
+      "요구사항정의서",
+      "프로그램 명세서",
+      "데이터베이스 설계서",
+      "테스트 결과서"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_31": {
+    "summary": "공고 관련 관리자 기능 요구사항을 정의한 문서로, 접수관리 및 선정평가처리 기능, 알림 기능, 통계 관리, 다운로드 기능 등을 포함하며, 요구사항 정의서 및 관련 문서를 산출물로 한다.",
+    "category": "specification",
+    "entities": [
+      "공고등록",
+      "접수관리",
+      "선정평가처리",
+      "신청내역 조회",
+      "일괄 다운로드",
+      "엑셀 다운로드",
+      "첨부파일 zip 다운로드",
+      "이용자 알림 기능",
+      "통계 관리",
+      "요구사항정의서"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_32": {
+    "summary": "공고 관련 이용자 기능 요구사항을 정의한 문서로, 공고확인, 신청, 접수확인, 결과확인 등의 기능 및 세부 사항을 포함하고 있으며, 사용자 인터페이스와 시스템 로직에 대한 요구사항을 명시하고 있다.",
+    "category": "specification",
+    "entities": [
+      "공고확인",
+      "공고신청",
+      "접수확인",
+      "결과확인",
+      "D-day 표시",
+      "서류 다운로드",
+      "사업자번호 유효성 검사",
+      "임시저장 기능",
+      "접수번호 자동 생성",
+      "수정 불가 팝업"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_33": {
+    "summary": "협약 관련 관리자 기능 요구사항에 대한 내용으로, 협약 요청 및 검토 등의 기능 요구사항을 포함하고 있다.",
+    "category": "specification",
+    "entities": [
+      "협약 요청",
+      "협약 검토",
+      "관리자 기능",
+      "목표시스템",
+      "협약 관련 요구사항"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_34": {
+    "summary": "문서는 협약 요청 및 검토 프로세스에 대한 기능 요구사항을 설명하며, 입력창 생성, 서류 업로드, 알림 기능, 승인/보완/반려 기능, 엑셀 및 ZIP 다운로드, 미제출자 알림 등 주요 기능을 포함한다.",
+    "category": "specification",
+    "entities": [
+      "협약요청",
+      "협약검토",
+      "서류 업로드",
+      "알림 기능",
+      "승인/보완/반려 기능",
+      "엑셀 다운로드",
+      "ZIP 다운로드",
+      "미제출자 현황 조회",
+      "수정·보완 요청 알림",
+      "요구사항정의서"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_35": {
+    "summary": "협약 관련 이용자 기능 요구사항에 대한 목표시스템의 요구사항 분류 및 주요 기능(협약요청, 협약검토 등)을 설명합니다.",
+    "category": "specification",
+    "entities": [
+      "협약요청",
+      "협약검토",
+      "협약 관련 이용자 기능",
+      "목표시스템",
+      "협약 관련 요구사항"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_36": {
+    "summary": "문서는 협약서 제출 및 체결 관련 기능을 설명하며, 서류 업로드, 임시저장, 제출 상태 확인, 포기 사유 입력, 최종 협약서 다운로드 기능 등을 포함하고 있으며, 요구사항정의서, 프로그램 명세서, 데이터베이스 설계서, 테스트 결과서 등의 문서 목록도 제시한다.",
+    "category": "specification",
+    "entities": [
+      "협약서제출",
+      "협약제출 요청",
+      "첨부파일 다운로드",
+      "서류 업로드",
+      "임시저장 기능",
+      "협약 포기",
+      "포기사유",
+      "서류제출 진행상태",
+      "협약체결",
+      "최종 협약서류"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_37": {
+    "summary": "성과 관련 관리자 기능 요구사항을 정의한 문서로, 성과자료 요청 및 확인 기능, 제출 요청 알림, 문서 업로드 및 다운로드, 승인/보완/반려 처리 등의 기능을 포함한다.",
+    "category": "specification",
+    "entities": [
+      "성과자료요청",
+      "성과자료확인",
+      "제출요청 알림",
+      "업로드 기능",
+      "엑셀 다운로드",
+      "승인/보완/반려 처리",
+      "협약서 다운로드",
+      "zip 파일 다운로드",
+      "요구사항정의서",
+      "프로그램 명세서"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_38": {
+    "summary": "성과 관련 이용자 기능 요구사항에 대한 정의와 세부 내용을 포함하며, 성과자료 제출 및 제출 확인 기능, 제출 상태 관리, 수정·보완 기능 등을 명시하고 있다.",
+    "category": "specification",
+    "entities": [
+      "성과자료제출",
+      "제출확인",
+      "첨부서류 다운로드",
+      "업로드 제출",
+      "수정 불가 메시지",
+      "신청상태",
+      "수정·보완 요청",
+      "제출 잔여기간(D-day)",
+      "요구사항정의서",
+      "프로그램 명세서"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_39": {
+    "summary": "자원조정심의 관련 관리자 기능 요구사항을 정의하며, 향후이용계획서 제출요청, 제출자료 확인, 승인/보완/반려 처리, 알림 기능 및 엑셀 다운로드 기능 등을 포함한다.",
+    "category": "specification",
+    "entities": [
+      "자원조정심의",
+      "향후이용계획서 제출요청",
+      "제출자료 확인",
+      "승인/보완/반려 처리",
+      "알림 기능",
+      "엑셀 다운로드",
+      "모집공고별 자원이용률",
+      "협약서 일괄 다운로드",
+      "제출 요청서류 업로드",
+      "관리자 기능"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_40": {
+    "summary": "문서는 자원조정심의 관련 이용자 기능 요구사항(SFR-013)과 자료실 관련 관리자 기능 요구사항(SFR-014)을 정의하며, 각각의 세부 기능과 산출물에 대한 정보를 포함하고 있다.",
+    "category": "specification",
+    "entities": [
+      "자원조정심의",
+      "향후이용계획서 자료제출",
+      "제출자료 업로드",
+      "신청상태",
+      "수정·보완 요청",
+      "자료실 등록",
+      "공지사항",
+      "FAQ",
+      "에디터(Editor)",
+      "산출정보"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_41": {
+    "summary": "자료실 관련 이용자 기능 요구사항을 정의한 문서로, 공지사항, 자료실, FAQ의 이용 및 다운로드 기능 제공을 포함하며, 요구사항정의서, 프로그램 명세서 등 산출물이 명시되어 있다.",
+    "category": "specification",
+    "entities": [
+      "자료실",
+      "공지사항",
+      "FAQ",
+      "이용자 기능",
+      "요구사항정의서",
+      "프로그램 명세서",
+      "데이터베이스 설계서",
+      "테스트 결과서",
+      "다운로드 기능",
+      "목표시스템"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_42": {
+    "summary": "회원관리 관련 관리자 요구사항을 정의한 문서로, 회원 현황 관리 및 정보 조회, Excel 다운로드 기능 등을 포함하며, 요구사항 정의서 및 설계서 등 산출물이 명시되어 있다.",
+    "category": "specification",
+    "entities": [
+      "회원관리",
+      "관리자 요구사항",
+      "회원 현황 관리",
+      "정보 조회",
+      "Excel 다운로드",
+      "기업명",
+      "책임자",
+      "실무자",
+      "전화번호",
+      "요구사항정의서"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_43": {
+    "summary": "회원관리 관련 이용자 요구사항을 정의한 문서로, 회원가입 프로세스, 개인정보 암호화, 간편인증 로그인 기능 등이 포함되어 있으며, 산출물로 요구사항정의서 및 관련 문서를 제시한다.",
+    "category": "specification",
+    "entities": [
+      "회원가입",
+      "개인정보수집동의",
+      "본인인증",
+      "간편인증로그인",
+      "카카오",
+      "네이버",
+      "PASS",
+      "회원정보",
+      "암호화",
+      "요구사항정의서"
+    ],
+    "difficulty": "intermediate",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_44": {
+    "summary": "ECR-001은 목표시스템의 장비구성 일반에 관한 요구사항을 정의하며, 시스템 장비구성 요구사항에 포함된다.",
+    "category": "specification",
+    "entities": [
+      "ECR-001",
+      "목표시스템",
+      "장비구성",
+      "시스템 장비구성 요구사항"
+    ],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_45": {
+    "summary": "문서는 목표시스템 구현을 위한 클라우드 기반 장비 임차 및 보안, 유지보수, 라이선스 제공 등의 요구사항을 명시하며, CSAP 인증을 받은 공공기관 전용 클라우드 서비스를 제안해야 한다고 규정한다.",
+    "category": "specification",
+    "entities": [
+      "클라우드컴퓨팅서비스 보안인증",
+      "CSAP",
+      "SSL/TLS 프로토콜",
+      "SSL 인증서",
+      "클라우드 서비스",
+      "웹서버",
+      "라이선스",
+      "유지보수",
+      "공공기관 전용 클라우드",
+      "시스템 장비구성"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_46": {
+    "summary": "제안서에 명시된 요구사항에 따라 클라우드 기반 빌링시스템을 구축하기 위한 서버, 보안솔루션, 저장공간 등의 사양과 제공 방식(클라우드 임차)을 규정하며, 시스템 개발 및 안정화 기간 동안의 운영 환경을 포함하여 사업비에 반영해야 함.",
+    "category": "specification",
+    "entities": [
+      "클라우드 임차",
+      "운용 및 관리서버",
+      "WEB 서버",
+      "WAS 서버",
+      "DB 서버",
+      "보안솔루션",
+      "웹방화벽 솔루션",
+      "DB암호화 솔루션",
+      "NAS 스토리지",
+      "오픈 소프트웨어 기반 DBMS"
+    ],
+    "difficulty": "advanced",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_47": {
+    "summary": "시스템 가용성 및 자원 사용률에 대한 성능 요구사항을 명시한 문서로, 365일 24시간 무중단 서비스 제공, 처리 시간 제한, 메모리 및 CPU 사용률 제한 등을 포함한다.",
+    "category": "specification",
+    "entities": [
+      "시스템 가용성",
+      "무중단 서비스",
+      "정기점검",
+      "처리시간",
+      "메모리 사용률",
+      "CPU 사용률",
+      "대량 데이터 처리",
+      "사전 공지",
+      "시스템 정기 배포",
+      "재기동"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_48": {
+    "summary": "DAR-001 요구사항은 데이터 표준화를 위한 원칙 및 가이드 수립을 포함하며, 데이터 요구사항 분류에 속한다.",
+    "category": "specification",
+    "entities": [
+      "DAR-001",
+      "데이터 표준화",
+      "데이터 표준 원칙",
+      "가이드"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_49": {
+    "summary": "문서는 공공데이터 표준화를 위한 원칙, 가이드 및 관리 방안을 제시하며, 범정부 표준을 준수하고 데이터 명명 규칙을 적용하여 DB 설계 및 운영을 수행하도록 요구한다.",
+    "category": "guide",
+    "entities": [
+      "데이터 표준 원칙",
+      "공공데이터 공통표준용어",
+      "공공기관의 데이터베이스 표준화 지침",
+      "데이터 명명 규칙",
+      "표준관리시스템",
+      "공공데이터 표준화 관리 매뉴얼",
+      "데이터베이스 분석/설계서"
+    ],
+    "difficulty": "intermediate",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_50": {
+    "summary": "데이터베이스 설계 요구사항에 대한 정의와 세부 내용을 포함하며, 데이터 구조 설계 원칙, 모델링 단계, 데이터 발생 규칙 정의 등을 명시하고 있다.",
+    "category": "specification",
+    "entities": [
+      "데이터베이스 설계",
+      "데이터 구조 설계",
+      "모델링",
+      "개념 데이터 모델",
+      "논리 데이터 모델",
+      "물리 데이터 모델",
+      "데이터 발생 규칙 정의서",
+      "DB보안",
+      "데이터 주제영역",
+      "데이터 분류체계"
+    ],
+    "difficulty": "advanced",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_51": {
+    "summary": "데이터 이관 요구사항에 대한 상세 내용을 포함하며, 이관 계획 수립, 데이터 정제, 정합성 검증, 보안 방안 등에 대한 절차와 기준을 명시하고 있다.",
+    "category": "specification",
+    "entities": [
+      "데이터 이관",
+      "목표시스템",
+      "데이터 무결성",
+      "일괄이행 방식",
+      "표준화된 코드체계",
+      "데이터 정제",
+      "테이블 매핑정의서",
+      "데이터 정합성 검증",
+      "민감 데이터",
+      "백업 및 복구방안"
+    ],
+    "difficulty": "advanced",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_52": {
+    "summary": "웹사이트 UI 구성에 대한 인터페이스 요구사항으로, 요구사항 번호 INR-001에 해당하며 전체 웹사이트의 UI 설계를 다루고 있다.",
+    "category": "specification",
+    "entities": [
+      "웹사이트 UI 구성",
+      "인터페이스 요구사항",
+      "INR-001"
+    ],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_53": {
+    "summary": "웹사이트 디자인 및 구축에 대한 기술적 요구사항과 창의적 디자인 적용, 시스템 연계성, 성능 최적화 등을 포함한 표준안 및 협의 절차를 설명한다.",
+    "category": "specification",
+    "entities": [
+      "레이아웃",
+      "컬러",
+      "폰트",
+      "아이콘",
+      "버튼",
+      "디자인 요소",
+      "웹사이트 구축",
+      "저작권",
+      "UI 기획",
+      "시스템 연계성"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_54": {
+    "summary": "이 문서는 이용자 UI 구성 및 시스템 간 표준 인터페이스에 대한 요구사항을 정의하며, 직관적이고 접근성 있는 UI 설계, 정보 시스템 간 API 기반 연계, 표준 연계 모듈 사용, 암호화 통신 등의 사항을 포함한다.",
+    "category": "specification",
+    "entities": [
+      "이용자 UI 구성",
+      "인터페이스 요구사항",
+      "NHN 클라우드",
+      "API",
+      "정보시스템",
+      "CSP",
+      "표준 연계 모듈",
+      "데이터 포맷",
+      "암호화 통신",
+      "포털"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_55": {
+    "summary": "TER-001은 성능 관련 통합테스트 및 통합업무에 대한 기능테스트 요구사항을 정의하며, 성능 관련 요구사항에 해당한다.",
+    "category": "specification",
+    "entities": [
+      "TER-001",
+      "기능테스트 요구사항",
+      "성능 관련 요구사항",
+      "통합테스트",
+      "통합업무"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_56": {
+    "summary": "문서는 서비스/업무별 단위 및 통합 테스트를 위한 방안과 절차를 제시하며, 시나리오 기반 테스트, 테스트 계획서 작성, 데이터 입력, 기능 검증 등을 포함한 체계적인 테스트 방법을 설명한다.",
+    "category": "guide",
+    "entities": [
+      "단위 테스트",
+      "통합 테스트",
+      "테스트 계획서",
+      "시나리오",
+      "시험 데이터",
+      "플랫폼 연동",
+      "공통기능",
+      "오류 데이터",
+      "서비스 품질",
+      "기능 테스트"
+    ],
+    "difficulty": "intermediate",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_57": {
+    "summary": "성능 관련 운영환경 및 시스템 성능 테스트, 웹호환성 준수에 대한 요구사항을 포함한 문서입니다. TER-002 요구사항에 해당하며, 운영환경 테스트 요구사항을 다룹니다.",
+    "category": "specification",
+    "entities": [
+      "TER-002",
+      "운영환경 테스트",
+      "시스템 성능 테스트",
+      "웹호환성",
+      "성능 요구사항",
+      "웹접근성"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_58": {
+    "summary": "시스템 운영환경 전환 및 성능 테스트, 웹 호환성 준수, 검사 및 테스트 결과 제출에 대한 절차와 요구사항을 설명하고 있습니다.",
+    "category": "specification",
+    "entities": [
+      "운영환경 전환",
+      "성능 테스트",
+      "W3C Markup Validator",
+      "W3C CSS Validator",
+      "Edge",
+      "Chrome",
+      "Safari",
+      "웹 호환성",
+      "전자정부서비스 웹 호환성 진단표",
+      "시스템 튜닝"
+    ],
+    "difficulty": "intermediate",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_59": {
+    "summary": "이 문서는 개인정보보호법 및 발주기관의 정보보안 정책 준수를 요구하는 보안 요구사항(SER-001)을 정의하며, 웹 서비스 개발 및 운영 시 취약점 점검, 보안 조치, 결과 제출 등의 절차를 명시하고 있다.",
+    "category": "specification",
+    "entities": [
+      "개인정보보호법",
+      "개인정보보호위원회",
+      "행정안전부",
+      "소프트웨어 개발보안 가이드",
+      "홈페이지 개인정보 노출방지 안내서",
+      "홈페이지 SW(웹) 개발보안 가이드",
+      "OWASP Top10",
+      "웹 취약점 점검",
+      "정보통신보안담당관",
+      "보안지침 준수 산출물"
+    ],
+    "difficulty": "intermediate",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_60": {
+    "summary": "이 문서는 시스템 개발 시 애플리케이션 및 데이터베이스 보안 요구사항을 정의하며, 개인정보 보호, 암호화, 접근 제어, 취약점 진단 등의 보안 기준을 명시하고 있다.",
+    "category": "specification",
+    "entities": [
+      "응용 및 DB보안",
+      "개인정보보호법",
+      "표준 개인정보 보호지침",
+      "개인정보보호위원회고시",
+      "암호화",
+      "접속로그",
+      "DB접근",
+      "소스코드 하드코딩",
+      "취약점 진단",
+      "서비스 오픈"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_61": {
+    "summary": "문서는 물리적 보안과 기술적 보안에 대한 요구사항을 설명하며, 프로젝트 사무실의 출입 보안, 정보 저장 매체의 반입 통제, 시스템 보안 기준 준수, 패스워드 관리, 보안 취약점 점검 등의 절차를 명시하고 있다.",
+    "category": "specification",
+    "entities": [
+      "물리적 보안",
+      "기술적 보안",
+      "정보시스템",
+      "USB메모리",
+      "클라우드",
+      "패스워드 관리",
+      "보안취약점 점검",
+      "FTP",
+      "Telnet",
+      "Finger"
+    ],
+    "difficulty": "intermediate",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_62": {
+    "summary": "원격지 개발에 대한 보안 요구사항을 제시하며, 개발사가 위험 요인을 식별하고 대응 방안, 개발 방법, 보안 관리 대책 등을 제안해야 한다. 또한 작업장소의 보안 준수 여부를 발주처와 협의하여 검토해야 한다.",
+    "category": "specification",
+    "entities": [
+      "원격지 개발",
+      "보안 요구사항",
+      "개발사",
+      "발주처",
+      "출입 통제",
+      "개인소유 PC",
+      "보조기억장치",
+      "생성문서",
+      "보안등급",
+      "보안점검표"
+    ],
+    "difficulty": "intermediate",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_63": {
+    "summary": "품질관리 일반사항에 대한 요구사항으로, 품질관리 조직과 운영절차, 품질관리계획, 품질보증활동 수행 및 산출물 제출, 문제 발생 시 대응 및 위험 요소 최소화를 요구한다.",
+    "category": "specification",
+    "entities": [
+      "품질관리 조직",
+      "품질관리계획",
+      "품질보증활동",
+      "사업수행계획서",
+      "품질관리 보고서",
+      "부하 테스트",
+      "운영서버",
+      "정보자원",
+      "발주기관",
+      "산출물"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_64": {
+    "summary": "이 문서는 정보화사업 추진 시 준수해야 할 개인정보 보호 및 보안 관련 제약사항을 규정하고 있으며, 개인정보 처리법규 준수, 접근 이력 기록, 암호화, 로그 관리 등을 포함한다.",
+    "category": "specification",
+    "entities": [
+      "개인정보 보호법",
+      "한국지능정보사회진흥원 개인정보 처리방침",
+      "개인정보 열람",
+      "접근 이력 기록",
+      "고유 식별정보 암호화",
+      "로그 저장 관리",
+      "정보화사업",
+      "법령 변경 반영",
+      "발주기관",
+      "정보보호 준수"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_65": {
+    "summary": "사업자는 과업 수행과 관련된 문서, 인원, 장비에 대한 보안대책을 마련하고, 보안각서 제출 및 보안관리 책임자 지정을 통해 정보보안 및 비밀유지를 준수해야 하며, 하도급 계약 시 동일 수준의 보안 조항을 포함해야 함.",
+    "category": "specification",
+    "entities": [
+      "사업자",
+      "보안각서",
+      "보안관리 책임자",
+      "사업자 보안관리 준수사항",
+      "외주 용역사업 보안특약 사항",
+      "하도급 계약",
+      "정보보안 관리",
+      "비밀유지 조항"
+    ],
+    "difficulty": "intermediate",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_66": {
+    "summary": "문서는 SW사업정보 저장소 데이터 작성 및 제출과 관련된 보안대책, 서약서, 자료관리, 보안점검, 자료회수 등에 대한 요구사항을 나열하고 있으며, 사업 종료 시 제출해야 할 자료 목록을 포함한다.",
+    "category": "specification",
+    "entities": [
+      "사업추진 보안대책",
+      "보안서약서",
+      "보안관리책임자",
+      "용역참여자",
+      "비밀유지계약서",
+      "업무인수인계 자료관리대장",
+      "보안취약점 점검",
+      "물리적 보안대책",
+      "관리적 보안대책",
+      "기술적 보안대책"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_67": {
+    "summary": "소프트웨어진흥법 제46조에 따라 SW 사업수주자는 사업정보 데이터를 작성 및 제출해야 하며, www.spir.kr 자료실의 안내문서를 참고해야 한다. 또한 사업수행계획서에 산출물 리스트를 명시하고, 기능점수 측정 전문가를 포함해야 한다.",
+    "category": "guide",
+    "entities": [
+      "소프트웨어진흥법 제46조",
+      "SW 사업정보",
+      "SW사업 수행 및 실적 정보",
+      "www.spir.kr",
+      "SW사업정보 저장소 데이터 제출 안내",
+      "사업수행계획서",
+      "단계별 산출물 리스트",
+      "기능점수 데이터",
+      "기능점수 측정 전문가",
+      "사업수주자"
+    ],
+    "difficulty": "intermediate",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_68": {
+    "summary": "프로젝트 수행 조직 관리 요구사항에 대한 정의와 세부 내용을 포함하며, PM의 소속, 보안서약서 제출, 외부PC 보안 설치, 정보화기기 사용 신고, 외부인터넷 연결 금지, 정보시스템 반출 통제, 기술적 자질 증빙 등의 보안 및 관리 규정을 명시하고 있다.",
+    "category": "specification",
+    "entities": [
+      "프로젝트관리자(PM)",
+      "보안서약서",
+      "외부PC",
+      "정보화기기",
+      "개발용 PC",
+      "노트북PC",
+      "정보시스템",
+      "발주기관",
+      "정보보안담당관",
+      "제안업체"
+    ],
+    "difficulty": "intermediate",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_69": {
+    "summary": "문서는 사업 수행 중 발생할 수 있는 위험 요소에 대한 사전 예방, 대응 방안, 추적 체계 및 시스템 장애 대비 백업 복구 방안 등을 제시해야 함을 명시하며, 일정 관리와 품질 관리, 보안 준수 등 전반적인 리스크 관리 절차를 강조한다.",
+    "category": "guide",
+    "entities": [
+      "위험 관리",
+      "리스크 관리 방안",
+      "시스템 오픈 일정",
+      "품질관리",
+      "보안 준수",
+      "백업 및 복구 방안",
+      "프로젝트 일정관리",
+      "이슈 추적",
+      "사후 대처방안",
+      "긴급 보고 및 회의"
+    ],
+    "difficulty": "intermediate",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_70": {
+    "summary": "사업수행계획서 제출 시 WBS나 Gantt Chart를 사용하여 세부 일정을 상세히 작성하고, 착수, 중간, 완료 보고 등 중요 일정을 마일스톤으로 표기하며, 계획 대비 10% 이상 지연 시 비상 대응 방안을 수립하고 진도 보고서를 작성해야 한다.",
+    "category": "guide",
+    "entities": [
+      "WBS",
+      "Gantt Chart",
+      "착수보고",
+      "중간보고",
+      "완료보고",
+      "마일스톤",
+      "산출물",
+      "진도 보고서",
+      "사업수행계획서",
+      "발주기관"
+    ],
+    "difficulty": "intermediate",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_71": {
+    "summary": "문서는 사업 수행 과정에서 요구되는 다양한 보고서(착수, 주간, 월간, 중간, 완료 보고서 등)의 제출 시기, 내용, 산출물 및 제출 절차를 규정하고 있으며, 수시보고 및 회의록 제출 의무도 포함하고 있다.",
+    "category": "guide",
+    "entities": [
+      "착수보고서",
+      "사업수행계획서",
+      "주간보고서",
+      "월간보고서",
+      "중간보고서",
+      "완료보고서",
+      "수시보고서",
+      "업무일지",
+      "IRM정보",
+      "기술이전"
+    ],
+    "difficulty": "intermediate",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_72": {
+    "summary": "프로젝트 관리 요구사항 PMR-004~PMR-006에 대한 내용으로, 산출물 관리, 검수 및 검사 관리, 안정화 지원에 대한 정의와 세부 내용이 포함되어 있으며, 특히 산출물 제출 시기, 검수 절차, 안정화 기간 및 지원 내용이 명시되어 있다.",
+    "category": "specification",
+    "entities": [
+      "산출물 관리",
+      "검수 및 검사 관리",
+      "안정화 지원",
+      "사업수행계획서",
+      "품질보증계획",
+      "USB",
+      "외장하드",
+      "빌링시스템",
+      "기술지원",
+      "하자보수"
+    ],
+    "difficulty": "intermediate",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_73": {
+    "summary": "시험운영에 대한 요구사항을 정의하고, 시스템 구축 후 서비스 오픈 전에 수행해야 할 시험운영 계획, 절차, 점검 항목, 검수 기준 및 대량자료 테스트 방안 등을 명시하고 있다.",
+    "category": "specification",
+    "entities": [
+      "시험운영",
+      "정보시스템",
+      "시스템 구축",
+      "테스트 단계",
+      "시험운영계획",
+      "기능 검증",
+      "하자 보완",
+      "시스템 전환 계획",
+      "기술이전",
+      "결과보고"
+    ],
+    "difficulty": "intermediate",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_74": {
+    "summary": "기술이전 및 교육계획에 대한 요구사항을 명시한 문서로, 프로젝트 수행 중 기술이전 방안, 교육계획 수립, 교육대상자별 교육내용 및 방법, 교육장소와 기자재 제공 등을 포함한다.",
+    "category": "specification",
+    "entities": [
+      "기술이전",
+      "교육계획",
+      "신기술",
+      "상용SW",
+      "시스템 운영",
+      "보안",
+      "비상 복구",
+      "운영직원",
+      "교육훈련방안",
+      "테블릿PC"
+    ],
+    "difficulty": "intermediate",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_75": {
+    "summary": "프로젝트 종료 후 기술지원 및 하자보수에 대한 요구사항을 규정하며, 무상 하자보수 기간, 지원 범위, 지원 방법, 유지보수 책임, 보고 의무 등을 상세히 명시하고 있다.",
+    "category": "specification",
+    "entities": [
+      "기술지원",
+      "하자보수",
+      "시스템",
+      "S/W",
+      "H/W",
+      "제안업체",
+      "계약업체",
+      "발주기관",
+      "검수완료일",
+      "무상보증기간"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_76": {
+    "summary": "제안서의 내용은 계약서와 동일한 효력이 있으며, 계약서에 명시된 내용이 우선함. 발주기관은 추가 자료를 요구할 수 있고, 제출된 자료 역시 제안서와 동일한 효력이 있음. 제안서 내용은 인공지능산업융합사업단이 요구하지 않는 한 변경 불가함.",
+    "category": "specification",
+    "entities": [
+      "제안서",
+      "계약서",
+      "발주기관",
+      "제안사",
+      "인공지능산업융합사업단"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_77": {
+    "summary": "제안서 작성 시의 기술적 요구사항과 형식, 제출 방식에 대한 지침을 제공하며, A4 용지 기준으로 200페이지 이내로 작성하고, 별첨 자료와 약어표를 포함해야 함을 명시함.",
+    "category": "guide",
+    "entities": [
+      "제안서",
+      "A4 용지",
+      "제안서 작성지침",
+      "기술적인 설명자료",
+      "별첨 자료",
+      "약어표",
+      "제안요약서",
+      "페이지 일련번호",
+      "조건표",
+      "파워포인트 포맷"
+    ],
+    "difficulty": "beginner",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_78": {
+    "summary": "제안서 작성에 대한 세부 지침과 요구사항을 명시한 문서로, 제안 내용의 명확성, 객관성, 허위 여부, 담합 금지 및 계약 후 책임 등에 대한 규정을 포함하고 있으며, 제안서 작성 목차도 제시하고 있다.",
+    "category": "guide",
+    "entities": [
+      "제안서",
+      "제안요청서",
+      "입찰유의서",
+      "계약조건",
+      "담합",
+      "사업방법론",
+      "품질관리",
+      "일정계획",
+      "보안 요구사항",
+      "데이터 요구사항"
+    ],
+    "difficulty": "intermediate",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_79": {
+    "summary": "The document lists five key areas: education and training, examination operations, confidentiality and security, emergency response, and technical support with defect repair.",
+    "category": "overview",
+    "entities": [
+      "교육훈련",
+      "시험운영",
+      "기밀보안",
+      "비상대책",
+      "기술지원",
+      "하자보수"
+    ],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_80": {
+    "summary": "이 문서는 제안서 작성에 필요한 구조와 내용 요건을 명시한 가이드로, 일반현황, 전략 및 방법론, 사업수행, 프로젝트 관리 등 각 항목에 대한 작성 방법을 설명하고 있다.",
+    "category": "guide",
+    "entities": [
+      "제안사",
+      "사업수행 방법론",
+      "서비스 요구사항",
+      "데이터 요구사항",
+      "보안 요구사항",
+      "프로젝트 관리",
+      "일정계획",
+      "관리방법론",
+      "위험요소",
+      "산출물"
+    ],
+    "difficulty": "intermediate",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_81": {
+    "summary": "문서는 서비스 운영을 위한 교육훈련, 시험운영, 기밀보안, 비상대책, 기술지원 및 하자보수 등 주요 운영 요소에 대한 구체적인 제시 요구사항을 포함하고 있다.",
+    "category": "specification",
+    "entities": [
+      "교육훈련",
+      "시험운영",
+      "기밀보안",
+      "재해복구(DR)",
+      "오토스케일링(Auto Scaling)",
+      "기술지원",
+      "하자보수",
+      "개인정보보호",
+      "서비스 보안성 확보방안",
+      "저작권 존중"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_82": {
+    "summary": "문서는 지방자치단체의 계약 체결 방식으로 협상에 의한 계약을 적용하며, 입찰 방법은 일반경쟁이며, 낙찰자 결정 기준은 행정안전부 예규에 따른 제7장의 규정을 따르는 내용을 설명한다.",
+    "category": "reference",
+    "entities": [
+      "일반경쟁",
+      "협상에 의한 계약",
+      "자체 평가",
+      "지방자치단체를 당사자로 하는 계약에 관한 법률 시행령",
+      "제43조",
+      "지방자치단체 입찰 시 낙찰자 결정기준",
+      "행정안전부 예규",
+      "제7장 협상에 의한 계약 낙찰자 결정기준"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_83": {
+    "summary": "본 문서는 소프트웨어 사업자로서의 입찰 참가 자격 요건과 상호출자제한기업집단 소속 기업 및 대기업의 참여 제한 사항을 규정하고 있다.",
+    "category": "guide",
+    "entities": [
+      "지방자치단체를 당사자로 하는 계약에 관한 법률시행령",
+      "국가종합전자조달시스템",
+      "나라장터(G2B)",
+      "소프트웨어산업 진흥법",
+      "소프트웨어 사업자",
+      "컴퓨터 관련 서비스업",
+      "업종코드 1468",
+      "입찰 참가자격",
+      "상호출자제한기업집단",
+      "중소 소프트웨어사업자"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_84": {
+    "summary": "문서는 소프트웨어사업자 일반 현황 관리확인서 상의 공공 소프트웨어사업 입찰참여 제한금액이 없음을 확인하는 내용을 포함한다.",
+    "category": "reference",
+    "entities": [
+      "소프트웨어사업자",
+      "일반 현황 관리확인서",
+      "공공 소프트웨어사업",
+      "입찰참여 제한금액"
+    ],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_85": {
+    "summary": "이 문서는 대기업 소프트웨어사업자가 참여할 수 있는 사업금액의 하한을 규정하고 있으며, 매출액에 따라 80억원, 40억원, 20억원 이상으로 나누어 설명하고 있다. 특히 중소기업이 중견기업으로 전환된 후 5년 이내인 경우에 대한 특별 규정도 포함하고 있다.",
+    "category": "reference",
+    "entities": [
+      "대기업",
+      "소프트웨어사업자",
+      "사업금액의 하한",
+      "매출액 8천억원 이상",
+      "매출액 8천억원 미만",
+      "중소기업기본법",
+      "중견기업 성장촉진 및 경쟁력 강화에 관한 특별법",
+      "중견기업",
+      "5년 이내"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_86": {
+    "summary": "본 사업은 단독 또는 공동수급 형태로 참여 가능하며, 공동수급 시 지방자치단체를 당사자로 하는 계약에 관한 법률 시행령 및 시행규칙에 따라 참가자격 요건을 준수해야 함.",
+    "category": "guide",
+    "entities": [
+      "공동수급",
+      "지방자치단체를 당사자로 하는 계약에 관한 법률",
+      "시행령 제13조",
+      "시행규칙 제14조",
+      "입찰 참가자격"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_87": {
+    "summary": "공동수급체의 구성 및 운영에 대한 규정을 설명하며, 대표사 선임, 지분율, 입찰자격, 하도급 금지 등의 요건을 명시하고 있다. 관련 기준은 「지방자치단체 입찰 및 계약집행기준」에 따른다.",
+    "category": "guide",
+    "entities": [
+      "공동수급체",
+      "대표사",
+      "주관 사업자",
+      "계약참여 최소지분율",
+      "공동이행방식",
+      "공동계약운용요령",
+      "공동수급 표준협정서",
+      "입찰참가자격",
+      "주사업자",
+      "하도급"
+    ],
+    "difficulty": "intermediate",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_88": {
+    "summary": "제안사는 평가위원회 참석 시 제안서 및 발표자료 각 7부 이상 제출해야 하며, 발표 및 질의응답 시간은 각각 20분 예정이며 일정안내 시 상세 내용이 제공될 예정이다.",
+    "category": "guide",
+    "entities": [
+      "제안서",
+      "발표자료",
+      "평가위원회",
+      "발표",
+      "질의응답",
+      "일정안내"
+    ],
+    "difficulty": "beginner",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_89": {
+    "summary": "공개경쟁을 통해 객관적이고 공정한 기준에 따라 많은 사업자에게 입찰 기회를 제공하고 우수 기술 보유 사업자를 선정하는 방식을 설명한다.",
+    "category": "overview",
+    "entities": [
+      "공개경쟁",
+      "객관적 기준",
+      "공정한 절차",
+      "입찰 기회",
+      "우수 기술 보유 사업자"
+    ],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_90": {
+    "summary": "문서는 지방자치단체 계약 관련 법률, 소프트웨어 기술성 평가 기준, 정보시스템 구축 지침 및 소프트웨어산업 진흥법 등과 같은 법적 및 기술적 기준을 열거하며, 관련 법률 개정 시 개정 내용을 반영하여 평가해야 한다고 명시한다.",
+    "category": "reference",
+    "entities": [
+      "지방자치단체를 당사자로 하는 계약에 관한 법률",
+      "협상에 의한 계약 낙찰자 결정기준",
+      "소프트웨어 기술성 평가기준",
+      "행정기관 및 공공기관 정보시스템 구축·운영 지침",
+      "소프트웨어산업 진흥법"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_91": {
+    "summary": "기술평가와 가격평가를 통해 종합평가점수를 산출하며, 기술평가가 90%, 가격평가가 10%의 비율로 이루어지고, 기술평가는 정량적 20점과 정성적 70점으로 구성된다.",
+    "category": "guide",
+    "entities": [
+      "기술평가",
+      "가격평가",
+      "종합평가점수",
+      "정량적 평가",
+      "정성적 평가",
+      "입찰가격 평가점수"
+    ],
+    "difficulty": "beginner",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_92": {
+    "summary": "접수된 제안서의 기술능력 평가는 행정안전부 예규 제283호에 따라 평가위원회를 구성하여 수행되며, 평가점수는 최고점과 최저점을 제외한 점수의 평균을 기준으로 90점 만점에 환산하고, 85% 이상인 자를 협상적격자로 선정한다. 평가점수는 소수점 다섯째자리에서 반올림된다.",
+    "category": "guide",
+    "entities": [
+      "지방자치단체 입찰시 낙찰자 결정 기준",
+      "행정안전부 예규 제283호",
+      "제안서평가 위원회",
+      "제안서 평가기준",
+      "기술능력평가",
+      "협상적격자",
+      "평가점수",
+      "소수점 다섯째자리 반올림"
+    ],
+    "difficulty": "intermediate",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_93": {
+    "summary": "협상대상자 선정 기준 및 협상 절차에 대해 설명하며, 종합평가점수 기준으로 우선협상대상자를 선정하고, 협상결과에 따라 사업자를 선정하는 방식을 명시한다. 평가결과에 대한 이의제기는 불가능하다.",
+    "category": "guide",
+    "entities": [
+      "협상대상자",
+      "종합평가점수",
+      "기술능력 평가점수",
+      "가격평가점수",
+      "우선협상대상자",
+      "협상순위",
+      "협상기간",
+      "재공고 입찰",
+      "제안서 내용",
+      "기술협상"
+    ],
+    "difficulty": "intermediate",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_94": {
+    "summary": "사업자의 선정 기준 절차는 행정안전부 예규에 따른 협상에 의한 계약 낙찰자 결정기준을 적용한다.",
+    "category": "reference",
+    "entities": [
+      "사업자",
+      "선정 기준 절차",
+      "협상에 의한 계약 낙찰자 결정기준",
+      "행정안전부 예규"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_95": {
+    "summary": "이 문서는 정성 제안서 평가 항목 및 배점한도를 정리한 평가 기준표로, 전략 및 방법론, 사업 수행 등 각 부문별 평가 항목과 기준, 요소, 배점한도를 명시하고 있다.",
+    "category": "specification",
+    "entities": [
+      "사업 이해도",
+      "추진전략",
+      "적용 서비스",
+      "방법론",
+      "서비스 요구사항",
+      "보안 요구사항",
+      "제약사항",
+      "정보보호표준",
+      "SW개발보안가이드",
+      "제안요청서"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_96": {
+    "summary": "이 문서는 품질 관리, 프로젝트 관리, 프로젝트 지원에 대한 평가 항목, 기준, 요소 및 배점한도를 정리한 평가 기준서로, 산출물 생성, 품질 관리, 테스트 요구사항, 일정 계획, 관리 역량 등 다양한 평가 항목을 포함하고 있다.",
+    "category": "specification",
+    "entities": [
+      "품질 관리",
+      "프로젝트 관리",
+      "프로젝트 지원",
+      "산출물 생성 및 관리",
+      "품질관리",
+      "테스트 요구사항",
+      "관리 방법론",
+      "일정계획",
+      "관리역량",
+      "지원조직"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_97": {
+    "summary": "신용평가등급별 평점표를 제공하며, 회사채, 기업어음, 기업신용평가등급에 따른 평점과 그 비율을 나열하고, 소수점 다섯째자리에서 반올림하는 방법을 설명합니다.",
+    "category": "reference",
+    "entities": [
+      "신용평가등급",
+      "회사채",
+      "기업어음",
+      "기업신용평가등급",
+      "평점",
+      "신용정보의 이용 및 보호에 관한 법률",
+      "자본시장과 금융투자업에 관한 법률",
+      "입찰공고일",
+      "반올림",
+      "등급별 평점"
+    ],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_98": {
+    "summary": "문서는 클라우드 관리플랫폼 또는 CSP 연계 구축 사업에 대한 실적인정범위와 사업예산 대비 수행실적에 따른 평가등급 기준을 설명하며, 최근 3년간 또는 7년간의 사업수행실적을 합산 적용하는 방법을 제시한다.",
+    "category": "specification",
+    "entities": [
+      "클라우드 관리플랫폼",
+      "CSP 연계 구축 사업",
+      "사업예산",
+      "평가등급",
+      "입찰공고일",
+      "사업수행실적",
+      "창업기업",
+      "최근 3년간",
+      "최근 7년간",
+      "실적인정범위"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_99": {
+    "summary": "제안사의 사업실적 평가 기준 및 수행실적 증명 제출 방법에 대해 규정하며, 클라우드 관리플랫폼 구축 또는 CSP 연계 구축 사업에 한해 실적 인정을 받을 수 있음을 명시한다.",
+    "category": "guide",
+    "entities": [
+      "실적증명",
+      "사업실적",
+      "클라우드 관리플랫폼",
+      "CSP 연계 구축 사업",
+      "유지관리 사업",
+      "HW/SW 단순 구축 사업",
+      "수행실적증명원",
+      "지방공기업법 제2조"
+    ],
+    "difficulty": "intermediate",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_100": {
+    "summary": "문서는 계약 수행 실적 평가 기준을 설명하며, 공동수급 참여 시의 실적 인정 방식과 계산 방법을 제시한다. 평가 기준일은 이행 완료 시점이며, 구성원별 수행실적에 지분율을 곱한 후 합산하여 최종 평가한다.",
+    "category": "guide",
+    "entities": [
+      "계약일자",
+      "납품기한",
+      "이행 완료 시점",
+      "공동수급",
+      "실제 참여비율",
+      "분담내용",
+      "수행실적",
+      "사업금액",
+      "지분율",
+      "평가"
+    ],
+    "difficulty": "intermediate",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_101": {
+    "summary": "이 문서는 기술자 경력별 인원수와 점수를 기반으로 평가 점수를 산출하는 기준을 설명하며, 총점 20점 이상일 경우 5점(100%)을 부여하는 등 평가 기준을 명시하고 있다.",
+    "category": "reference",
+    "entities": [
+      "기술자 경력별 인원수",
+      "경력별 점수",
+      "평가 기준",
+      "평점"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_102": {
+    "summary": "문서는 입찰 시 제안사의 재직자 증명, 경력 증명서 제출, 기술자격 검증, 공동수급체의 실적 평가 방법 등을 규정하고 있으며, 평가 절차와 관련된 구체적인 기준을 명시하고 있다.",
+    "category": "guide",
+    "entities": [
+      "재직증명서",
+      "4대 보험 가입 입증 서류",
+      "소프트웨어기술자 경력증명서",
+      "경력관리기관",
+      "기술자격 검증서류",
+      "공동수급체",
+      "지분율",
+      "기술인력보유현황 점수",
+      "평가 절차",
+      "반올림"
+    ],
+    "difficulty": "intermediate",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_103": {
+    "summary": "A table categorizing items by duration ranges: 10 years or more, 5 to 10 years, 2 to 5 years, and less than 2 years.",
+    "category": "reference",
+    "entities": [],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_104": {
+    "summary": "이 문서는 임금체불 및 고용개선조치 미이행에 따른 평가기준과 감점방법을 규정한 평가항목을 설명하며, 입찰 시 해당 사유가 있는 경우 출자비율 또는 분담비율에 따라 감점을 적용하는 절차를 명시하고 있다.",
+    "category": "specification",
+    "entities": [
+      "근로기준법",
+      "고용노동부장관",
+      "체불사업주",
+      "남녀고용평등과 일·가정 양립 지원에 관한 법률",
+      "적극적 고용개선조치 미이행사업주",
+      "입찰공고일",
+      "공동수급체",
+      "중소기업협동조합",
+      "출자비율",
+      "분담비율"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_105": {
+    "summary": "문서는 인공지능산업융합사업단의 제안서 제출 및 계약 관련 규정을 명시하며, 제안서의 사용 제한, 인력 구성, 자료 보관, 법적 준수 사항, 입찰 무효 조건 및 부정행위에 대한 제재 등을 포함한다.",
+    "category": "guide",
+    "entities": [
+      "제안요청서",
+      "제안서 인력",
+      "인공지능산업융합사업단",
+      "입찰 공고문",
+      "지방자치단체를 당사자로 하는 계약에 관한 법률",
+      "소프트웨어 진흥법",
+      "행정안정부 예규",
+      "용역입찰 유의서",
+      "계약상의 사업",
+      "입찰 참가자"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_106": {
+    "summary": "제안서는 반환되지 않으며 제안사가 모든 비용을 부담하며, 본 사업은 제안서 보상대상 사업이 아니므로 보상이 실시되지 않음.",
+    "category": "guide",
+    "entities": [
+      "제안서",
+      "소프트웨어사업 계약 및 관리감독에 관한 지침",
+      "과학기술정보통신부고시",
+      "제안사",
+      "비용 부담",
+      "제안서 보상"
+    ],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_107": {
+    "summary": "본 문서는 소프트웨어 진흥법 제50조에 따른 과업심의위원회 개최 및 과업내용 변경 시 계약금액·계약기간 조정 절차에 관한 규정을 설명하며, 계약상대자가 과업변경요청서를 제출하여 위원회 개최를 요청할 수 있음을 안내한다.",
+    "category": "guide",
+    "entities": [
+      "소프트웨어 진흥법",
+      "과업심의위원회",
+      "과업내용 변경",
+      "계약금액 조정",
+      "계약기간 조정",
+      "계약상대자",
+      "국가기관등의 장",
+      "소프트웨어사업 과업변경요청서",
+      "지침 별지 13호서식"
+    ],
+    "difficulty": "intermediate",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_108": {
+    "summary": "사업 수행을 위한 작업장소는 인공지능산업융합사업단과 협의하여 결정되며, 제안사가 관련 비용을 부담해야 하며, 보안요구사항을 준수한 장소를 제안해야 하며, 인증 보유 시 우대 가능하다.",
+    "category": "guide",
+    "entities": [
+      "인공지능산업융합사업단",
+      "작업장소",
+      "보안요구사항",
+      "정보보호체계 인증",
+      "소프트웨어프로세스 품질인증",
+      "사업수행사",
+      "사업예산",
+      "작업장소 사용료",
+      "수도광열비",
+      "부대비용"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_109": {
+    "summary": "문서는 원격지 개발 시의 보안관리 대책과 계약목적물의 지식재산권 귀속, SW산출물 반출 절차에 대한 규정을 명시하고 있으며, 사업수행사의 의무와 인공지능산업융합사업단의 역할을 설명한다.",
+    "category": "specification",
+    "entities": [
+      "원격지 개발",
+      "보안관리대책",
+      "잠금장치",
+      "출입통제",
+      "지식재산권",
+      "SW산출물",
+      "인공지능산업융합사업단",
+      "계약서",
+      "제안요청서",
+      "누출금지 대상정보"
+    ],
+    "difficulty": "intermediate",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_110": {
+    "summary": "본 사업에서 개발되는 소프트웨어는 용역계약일반조건 제56조에 따라 타 기관과 공동활용할 계획이 없음을 사전에 안내하고 있음.",
+    "category": "other",
+    "entities": [
+      "소프트웨어",
+      "용역계약일반조건",
+      "제56조",
+      "계약목적물",
+      "지식재산권",
+      "타 기관",
+      "공동활용"
+    ],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_111": {
+    "summary": "본 사업에 포함된 SW사업의 하자담보책임기간은 인공지능산업융합사업단의 검사 후 사업 완성 확인 시 1년으로 정하며, 관련 근거는 소프트웨어 진흥법 제60조이다.",
+    "category": "reference",
+    "entities": [
+      "SW사업",
+      "하자담보책임기간",
+      "인공지능산업융합사업단",
+      "소프트웨어 진흥법",
+      "제60조"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_112": {
+    "summary": "계약상 의무를 지체한 사업자는 계약금액에 지체상금율과 지체일수를 곱한 금액을 발주기관에 현금으로 배상해야 하며, 지체상금은 대가, 이자, 예치금 등과 상계 가능하며, 기타 사항은 관련 법률 및 계약예규를 준용한다.",
+    "category": "reference",
+    "entities": [
+      "지체상금",
+      "계약금액",
+      "지체상금율",
+      "지체일수",
+      "발주기관",
+      "계약자",
+      "대가",
+      "이자",
+      "예치금",
+      "지방자치단체를 당사자로 하는 계약에 관한 법률"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_113": {
+    "summary": "입찰 및 사업 수행 과정에서 인공지능산업융합사업단이 지정한 누출금지 대상정보를 무단으로 누출할 경우, 관련 법령에 따라 부정당업자로 처리되어 입찰참가자격이 제한된다는 내용입니다.",
+    "category": "guide",
+    "entities": [
+      "인공지능산업융합사업단",
+      "누출금지 대상정보",
+      "입찰",
+      "사업 수행",
+      "부정당업자",
+      "입찰참가자격 제한"
+    ],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_114": {
+    "summary": "본 문서는 소프트웨어 개발사업의 적정 사업기간 산정 및 영향평가를 수행한 사업에 대한 기준과 절차를 설명하며, 관련 법령 및 지침을 근거로 하고 있다.",
+    "category": "guide",
+    "entities": [
+      "소프트웨어사업 계약 및 관리감독에 관한 지침",
+      "소프트웨어 개발사업 적정 사업기간 산정기준",
+      "소프트웨어 진흥법",
+      "소프트웨어사업 영향평가",
+      "적정 사업기간 종합 산정서"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_115": {
+    "summary": "문서는 다양한 서식 항목을 나열한 목록으로, 일반현황, 자본금, 사업실적, 경영상태, 기술인력, 보안서약서 등 기업 및 프로젝트 제안에 필요한 서식을 포함하고 있습니다.",
+    "category": "reference",
+    "entities": [
+      "서식 1호",
+      "서식 2호",
+      "서식 3호",
+      "서식 4호",
+      "서식 5호",
+      "서식 6호",
+      "서식 7호",
+      "서식 8호",
+      "서식 9호",
+      "서식 10호"
+    ],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_116": {
+    "summary": "이 문서는 회사 정보를 입력하는 템플릿으로, 회사명, 대표자, 사업분야, 주소, 전화번호, 설립년도, 종사기간 등의 항목을 포함하며 주요 연혁을 기록하는 데 사용된다.",
+    "category": "reference",
+    "entities": [
+      "회사명",
+      "대표자",
+      "사업분야",
+      "주소",
+      "전화번호",
+      "회사설립년도",
+      "해당부문 종사기간",
+      "주요연혁"
+    ],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_117": {
+    "summary": "이 문서는 컨설팅, 개발, 교육 부문의 매출액을 M-2년도, M-1년도, M년도별로 구분하여 표시하는 틀을 제공하며, 컨설팅 매출액은 BPR/ISP, 전략컨설팅, 보안컨설팅, 감리 등으로 세부 분류되어야 함을 안내한다.",
+    "category": "reference",
+    "entities": [
+      "컨설팅부문",
+      "BPR/ISP",
+      "전략컨설팅",
+      "보안컨설팅",
+      "감리",
+      "개발부문",
+      "교육부문",
+      "○부문",
+      "매출액",
+      "자본금"
+    ],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_118": {
+    "summary": "이 문서는 사업 실적 기재에 관한 지침을 제공하며, 계약금액, 발주처, 비고 등 항목을 기재할 때의 규칙과 증빙서류 제출 방침을 설명한다.",
+    "category": "guide",
+    "entities": [
+      "사업 실적",
+      "계약금액",
+      "발주처",
+      "비고",
+      "하도급",
+      "공동도급계약",
+      "이행실적확인서",
+      "실적증명서",
+      "계약서",
+      "실적증명첨부서류"
+    ],
+    "difficulty": "intermediate",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_119": {
+    "summary": "문서는 입찰자에게 요구되는 최근 3년간의 관련 사업 실적 기재 방법 및 제출 요건을 안내하며, 계약금액, 사업기간, 실적증명서 제출 등에 대한 구체적인 지침을 제공한다.",
+    "category": "guide",
+    "entities": [
+      "입찰자",
+      "공고일",
+      "사업 실적",
+      "계약금액",
+      "발주처",
+      "실적증명서",
+      "원본대조필",
+      "수행증명서",
+      "한국소프트웨어산업협회장",
+      "소프트웨어사업 수행실적 확인서"
+    ],
+    "difficulty": "intermediate",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_120": {
+    "summary": "문서는 재무제표 작성 및 제출에 필요한 항목을 표로 제시하며, 최근 3년간의 결산서와 신용평가등급확인서 제출을 의무화하고 있습니다. 또한 신용평가등급의 유효성과 제출 기준을 명시하고 있습니다.",
+    "category": "guide",
+    "entities": [
+      "재무제표",
+      "결산서",
+      "자기자본비율",
+      "유동비율",
+      "신용평가등급확인서",
+      "신용정보의 이용 및 보호에 관한 법률",
+      "자본시장과 금융투자업에 관한 법률",
+      "회사채",
+      "기업어음",
+      "기업신용평가등급"
+    ],
+    "difficulty": "intermediate",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_121": {
+    "summary": "문서는 입찰에 필요한 기술자 재직 증명, 경력 증명, 기술자격 검증서류 제출 요건 및 공동수급체의 평가 방법을 설명하며, 제안사의 기술인력 평가 기준을 명시하고 있다.",
+    "category": "guide",
+    "entities": [
+      "재직증명서",
+      "4대 보험 가입 입증 서류",
+      "소프트웨어기술자 경력증명서",
+      "한국소프트웨어산업협회",
+      "경력관리기관",
+      "SW기술자 경력증명서",
+      "기술자격 검증서류",
+      "공동수급체",
+      "지분율",
+      "평가 점수"
+    ],
+    "difficulty": "intermediate",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_122": {
+    "summary": "이 문서는 개인의 소속부문, 현직위, 성명, 생년월일, 해당분야 및 근무경력 등을 입력하는 양식 템플릿을 보여줍니다.",
+    "category": "reference",
+    "entities": [],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_123": {
+    "summary": "이 문서는 참여 사업 경력 기재에 대한 안내 및 구비서류, 유의사항을 포함한 지침서로, 허위 기재 시 협상 대상자 제외 및 계약 해제 가능함을 명시하고 있다.",
+    "category": "guide",
+    "entities": [
+      "재직증명서",
+      "4대보험 가입 증명서류",
+      "한국소프트웨어산업협회",
+      "소프트웨어기술자 경력증명서",
+      "경력관리기관",
+      "SW기술자 경력증명서",
+      "입찰 공고일",
+      "협상대상자",
+      "계약 해제",
+      "허위사실"
+    ],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_124": {
+    "summary": "이 문서는 동의 여부를 선택할 수 있는 테이블 형식의 양식으로, 소속회사, 성명, 직위, 생년월일, 동의여부, 서명 항목을 포함하고 있습니다.",
+    "category": "other",
+    "entities": [],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_125": {
+    "summary": "인공지능산업융합사업단은 AI데이터센터 서비스 빌링시스템 구축 사업자 선정을 위해 입찰 서류 접수 시 성명, 생년월일, 학력, 경력, 연락처 등의 개인정보를 수집하고 있으며, 사업수행기관 선정 절차를 이행 중이다.",
+    "category": "guide",
+    "entities": [
+      "인공지능산업융합사업단",
+      "AI데이터센터 서비스 빌링시스템",
+      "입찰 관련서류",
+      "개인정보",
+      "성명",
+      "생년월일",
+      "학력",
+      "경력",
+      "연락처",
+      "인적사항 증명서"
+    ],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_126": {
+    "summary": "본 문서는 개인정보의 보존 기간 및 보유 근거를 설명하며, AI데이터센터 서비스 빌링시스템 구축 사업 수행자 선정을 위한 개인정보 수집에 대한 동의를 요청하고 있습니다. 개인정보는 원칙적으로 목적 달성 후 파기되지만, 신청 관련 정보는 5년간 보존됩니다.",
+    "category": "guide",
+    "entities": [
+      "개인정보",
+      "AI데이터센터 서비스 빌링시스템",
+      "지방자치단체",
+      "계약에 관한 법률 시행령",
+      "정보주체",
+      "신청 관련 정보",
+      "보존기간",
+      "보유근거",
+      "사업 수행자 선정"
+    ],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_127": {
+    "summary": "이 문서는 제안요청서 수용여부를 기록하는 참조표의 예시를 보여주며, 실제 내용은 제안서 목차 다음 페이지에 작성된다고 안내한다.",
+    "category": "guide",
+    "entities": [
+      "제안요청서",
+      "수용여부 참조표",
+      "제안서 목차"
+    ],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_128": {
+    "summary": "문서는 최근 3년 내 유사사업 분야의 수행 실적금액 합계를 기재하는 테이블을 포함하고 있으며, 금액과 비고 항목이 빈 상태로 표시되어 있다.",
+    "category": "reference",
+    "entities": [
+      "유사사업 분야",
+      "실적금액",
+      "최근 3년 내",
+      "합계"
+    ],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_129": {
+    "summary": "A table format for credit rating levels of corporate bonds or commercial paper, with a note indicating that for joint ventures, the contribution or sharing ratio of each member should be indicated.",
+    "category": "reference",
+    "entities": [
+      "회사채",
+      "기업어음",
+      "신용평가등급",
+      "기업신용평가등급",
+      "공동수급체",
+      "출자비율",
+      "분담비율"
+    ],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_130": {
+    "summary": "빈 테이블로 구성된 문서 조각으로, 소속, 성명, 유사사업 참여경력, 비고 등의 항목이 포함되어 있으며, 단위는 년 개월로 표시되어 있다.",
+    "category": "other",
+    "entities": [],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_131": {
+    "summary": "An empty table with headers for certification details including issuing authority, name, date of acquisition, and remarks, with one row partially filled with '계'.",
+    "category": "reference",
+    "entities": [],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_132": {
+    "summary": "본 문서는 인공지능산업융합사업단 사업 수행과 관련된 기밀 유지에 대한 서약서로, 서약자와 소속업체가 기밀 정보를 누설하지 않으며, 관련 법령 및 계약에 따라 책임을 지는 것을 확인하는 내용을 포함한다.",
+    "category": "other",
+    "entities": [
+      "인공지능산업융합사업단",
+      "기밀사항",
+      "사업자 대표",
+      "발주기간 담당자",
+      "서약서",
+      "법령",
+      "계약",
+      "본사",
+      "하도급자",
+      "서약자"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_133": {
+    "summary": "본 문서는 인공지능산업융합사업단 관련 업무 수행 시 국가기밀 보호를 위한 서약서로, 기밀 누설 금지 및 법적 책임에 대한 내용을 포함하고 있다.",
+    "category": "other",
+    "entities": [
+      "인공지능산업융합사업단",
+      "정보시스템",
+      "국가기밀",
+      "전자정부법",
+      "제35조",
+      "제76조",
+      "서약서",
+      "보안규정",
+      "기밀누설",
+      "법적처벌"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_134": {
+    "summary": "이 문서는 사업 수행과 관련된 보안사항 준수를 서약하는 확약서로, 자료의 반납 및 파기, 정보 유출 금지, 하도급업체에 대한 보안 책임, 위반 시의 법적 책임 등을 포함한다.",
+    "category": "other",
+    "entities": [
+      "보안확약서",
+      "사업수행",
+      "자료 반납",
+      "정보 유출 금지",
+      "하도급업체",
+      "법적책임",
+      "사업 참여 제한",
+      "손해배상",
+      "인공지능산업융합사업단",
+      "서약업체"
+    ],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_135": {
+    "summary": "본 문서는 인공지능산업융합사업단과의 사업 수행 과정에서 취득한 기밀사항의 보호 및 산출물의 제출 및 삭제에 대한 서약서로, 위반 시 법적 책임을 지는 내용을 포함하고 있습니다.",
+    "category": "other",
+    "entities": [
+      "인공지능산업융합사업단",
+      "기밀사항",
+      "산출물",
+      "서약서",
+      "법령",
+      "계약",
+      "PC",
+      "담당자",
+      "서명",
+      "연락처"
+    ],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_136": {
+    "summary": "본 문서는 용역사업 참여자에 대한 개인정보 수집·이용 동의서로, 수집 목적, 항목, 보유 기간 및 동의 거부 시의 처리 방침을 명시하고 있다.",
+    "category": "other",
+    "entities": [
+      "개인정보",
+      "수집·이용 목적",
+      "보안확약",
+      "소속(직위)",
+      "성명",
+      "연락처",
+      "보유·이용 기간",
+      "동의거부",
+      "용역사업 참여 제한",
+      "개인정보 수집·이용 동의"
+    ],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_137": {
+    "summary": "이 문서는 정보 보안 위반 사항을 심각, 중대 두 가지 등급으로 분류하고, 각각의 위반 사례에 대한 처리 기준을 명시한 규정서입니다. 비밀 정보 유출, 시스템 해킹, 보안 관리 소홀 등에 대한 제재 조치가 포함되어 있습니다.",
+    "category": "guide",
+    "entities": [
+      "비밀 정보",
+      "대외비 급 정보",
+      "개인정보",
+      "신상정보",
+      "비공개 항공사진",
+      "공간정보",
+      "정보시스템",
+      "해킹",
+      "악성코드",
+      "보안 USB"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_138": {
+    "summary": "이 문서는 보안 위반 사항을 보통과 경미로 구분하여 각각의 위규 사항과 처리 기준을 명시한 안내서로, 기관 내 정보 보안 및 사무실 관리에 대한 규정을 설명한다.",
+    "category": "guide",
+    "entities": [
+      "정보 보안",
+      "정책 자료",
+      "사무실 보안",
+      "보호구역",
+      "전산정보",
+      "휴대용 저장매체",
+      "PC 비밀번호",
+      "보안장비",
+      "경보 시스템",
+      "비인가 메신저"
+    ],
+    "difficulty": "beginner",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_139": {
+    "summary": "문서는 보안 위규에 따른 위약금 부과 기준을 A~D 등급으로 구분하여 설명하며, 위약금은 다른 요인에 의해 상쇄되지 않으며 사업 완료 시 지출금액 조정을 통해 정산된다고 명시한다.",
+    "category": "specification",
+    "entities": [
+      "위규 수준",
+      "A급",
+      "B급",
+      "C급",
+      "D급",
+      "위약금",
+      "사업자 보안위규 처리기준",
+      "총 사업비",
+      "보안사고",
+      "지출금액 조정"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_140": {
+    "summary": "문서는 기관의 정보시스템과 관련된 비공개 정보 항목을 나열하며, IP 주소, 시스템 구성, 접근 권한, 취약점 분석 결과, 보안 시스템 설정 정보, 개인정보 및 비밀 정보 등 다양한 민감 정보를 포함하고 있다.",
+    "category": "reference",
+    "entities": [
+      "정보시스템",
+      "IP주소",
+      "제조사",
+      "제품버전",
+      "정보통신망 구성도",
+      "환경파일",
+      "이용자계정",
+      "비밀번호",
+      "취약점 분석",
+      "보안시스템"
+    ],
+    "difficulty": "advanced",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_141": {
+    "summary": "문서는 사업 참여 인원에 대한 보안 교육 및 서약서 제출, 주기적인 보안 교육 실시, 인력 변동 시 1일 내 신고를 요구하는 보안 관련 규정을 설명한다.",
+    "category": "guide",
+    "entities": [
+      "보안서약서",
+      "보안교육",
+      "인공지능산업융합사업단",
+      "시스템 접근 권한",
+      "인력변동 관리"
+    ],
+    "difficulty": "intermediate",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_142": {
+    "summary": "문서는 사업자가 인공지능산업융합사업단으로부터 제공받는 비밀정보를 보호하고 관리해야 할 의무를 명시하며, 중요정보의 관리 방법에 대해 언급한다.",
+    "category": "guide",
+    "entities": [
+      "비밀정보",
+      "인공지능산업융합사업단",
+      "DB정보",
+      "IP 정보",
+      "상세 시스템 구성도",
+      "미공개 출원 정보",
+      "개인정보",
+      "비밀지정문서",
+      "계약 이행",
+      "중요정보"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_143": {
+    "summary": "사업자는 사무실 또는 용역업무 공간에 대해 일일 보안점검을 수행해야 하며, 인공지능산업융합사업단의 보안점검에서 지적사항이 발생 시 [별첨1]에 따른 벌칙 규정을 준수해야 한다.",
+    "category": "guide",
+    "entities": [
+      "사무실",
+      "용역업무 공간",
+      "일일 보안점검",
+      "인공지능산업융합사업단",
+      "보안점검",
+      "지적사항",
+      "벌칙 규정",
+      "별첨1"
+    ],
+    "difficulty": "beginner",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_144": {
+    "summary": "사업자는 전산장비 반·출입 시 보안프로그램 설치 및 데이터 삭제를 포함한 보안 조치를 수행해야 하며, 보안USB 외의 저장매체 사용을 금지하고, 장비를 방치해서는 안 된다.",
+    "category": "guide",
+    "entities": [
+      "PC",
+      "노트북",
+      "PMS",
+      "내 PC 지키미",
+      "보안프로그램",
+      "바이러스/악성코드 검사",
+      "보안USB",
+      "저장 데이터 삭제",
+      "인공지능산업융합사업단",
+      "정보보안담당"
+    ],
+    "difficulty": "beginner",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_145": {
+    "summary": "The document specifies that exceptions to security compliance requirements must be reviewed by the AI Industry Convergence Project's information security officer. It is part of guidelines for software business contracts and management supervision.",
+    "category": "guide",
+    "entities": [
+      "사업자 보안관리 준수사항",
+      "인공지능산업융합사업단",
+      "정보보안담당",
+      "예외 허용사항",
+      "보안성 검토",
+      "소프트웨어사업 계약",
+      "관리감독",
+      "지침"
+    ],
+    "difficulty": "intermediate",
+    "actionable": true
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_146": {
+    "summary": "AI 데이터센터 서비스 빌링시스템 구축 사업의 기본 정보, 운영 계획, 민간 소프트웨어 시장 침해 가능성, 사업 필요성 및 종합 의견을 포함한 평가서입니다. 사업은 2025년 10월 31일까지 진행되며, 일반 국민 및 기업 1,000명을 대상으로 제공됩니다.",
+    "category": "overview",
+    "entities": [
+      "AI 데이터센터 서비스 빌링시스템",
+      "계약일",
+      "2025년 10월 31일",
+      "인공지능산업융합사업단",
+      "운영기관",
+      "내부 직원",
+      "일반 국민 또는 기업",
+      "민간 소프트웨어 시장 침해 가능성",
+      "Open API",
+      "공공데이터 활용 공공서비스 제공 및 정비 가이드라인"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  },
+  "fff_QwenQwen3-VL-30B-A3B-Instruct_260209_165421.meta_147": {
+    "summary": "AI 데이터센터 서비스 빌링시스템 구축 사업의 적정 개발기간을 기능점수, 사업기초자료, 유사사업 자료 등을 기반으로 산정한 결과, 4.0개월로 추정하였으며, 이에 대한 종합의견과 위원회 결론이 포함되어 있습니다.",
+    "category": "specification",
+    "entities": [
+      "AI 데이터센터 서비스 빌링시스템",
+      "기능점수(FP)",
+      "소프트웨어사업 계약 및 관리감독에 관한 지침",
+      "사업계획서",
+      "예산신청서",
+      "제안요청서",
+      "유사사업 자료",
+      "인공지능산업융합사업단",
+      "위 원 안",
+      "위 원 이"
+    ],
+    "difficulty": "intermediate",
+    "actionable": false
+  }
+}

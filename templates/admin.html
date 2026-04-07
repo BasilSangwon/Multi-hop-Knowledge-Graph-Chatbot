@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin - MKG Chatbot</title>
+<link rel="stylesheet" href="/static/css/common.css?v=1">
+<link rel="stylesheet" href="/static/css/admin.css?v=1">
+</head>
+<body>
+
+<!-- Header -->
+<div class="header">
+  <h1>MKG Chatbot Admin</h1>
+  <div class="header-actions">
+    <button class="restart-btn" onclick="restartServer()">⟳ 서버 리셋</button>
+    <a href="/">← 채팅으로</a>
+  </div>
+</div>
+
+<!-- Pipeline Bar -->
+<div class="pipeline-bar">
+  <div class="pipeline-step" onclick="goPhase(1)">
+    <div class="step-dot active" id="dot-1">1</div>
+    <span class="step-label active" id="lbl-1">Setup</span>
+  </div>
+  <div class="step-connector" id="conn-1"></div>
+  <div class="pipeline-step" onclick="goPhase(2)">
+    <div class="step-dot wait" id="dot-2">2</div>
+    <span class="step-label" id="lbl-2">Ingest</span>
+  </div>
+  <div class="step-connector" id="conn-2"></div>
+  <div class="pipeline-step" onclick="goPhase(3)">
+    <div class="step-dot wait" id="dot-3">3</div>
+    <span class="step-label" id="lbl-3">Verify</span>
+  </div>
+  <div class="step-connector" id="conn-3"></div>
+  <div class="pipeline-step" onclick="location.href='/'">
+    <div class="step-dot wait" id="dot-4">4</div>
+    <span class="step-label" id="lbl-4">Chat →</span>
+  </div>
+</div>
+
+<!-- Phase Container -->
+<div class="phase-container">
+
+  <!-- ═══════ Phase 1: Setup ═══════ -->
+  <div class="phase-content active" id="phase-1">
+    <div class="phase-title">Phase 1: 설정</div>
+
+    <div class="card">
+      <h3>모델 설정</h3>
+      <div class="two-col">
+        <div>
+          <div class="form-group">
+            <label>답변 생성 모델</label>
+            <select id="chatModel"></select>
+          </div>
+          <div class="form-group">
+            <label>추출 모델 (트리플 추출용)</label>
+            <select id="extractModel"></select>
+          </div>
+        </div>
+        <div>
+          <div class="form-group">
+            <label>검색 설정</label>
+            <div style="font-size:12px; color:var(--text-secondary); padding:8px 0;">
+              <div>SEARCH_TOP_K: <strong id="cfgTopK">-</strong></div>
+              <div>BM25 가중치: <strong id="cfgBm25">-</strong> | Vector: <strong id="cfgVec">-</strong></div>
+              <div>Graph 가중치: <strong id="cfgGraph">-</strong></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>연결 상태</h3>
+      <div id="statusRows">
+        <div class="status-row"><div class="status-dot" id="st-vllm"></div><span class="status-label">vLLM (DGX)</span><span class="status-value" id="sv-vllm">확인 중...</span></div>
+        <div class="status-row"><div class="status-dot" id="st-neo4j"></div><span class="status-label">Neo4j</span><span class="status-value" id="sv-neo4j">확인 중...</span></div>
+        <div class="status-row"><div class="status-dot" id="st-chroma"></div><span class="status-label">ChromaDB</span><span class="status-value" id="sv-chroma">확인 중...</span></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>현재 데이터 현황</h3>
+      <div class="card-grid" id="statsGrid">
+        <div class="stat-box"><div class="stat-num" id="statChunks">-</div><div class="stat-label">ChromaDB 청크</div></div>
+        <div class="stat-box"><div class="stat-num" id="statEntities">-</div><div class="stat-label">엔티티</div></div>
+        <div class="stat-box"><div class="stat-num" id="statRelations">-</div><div class="stat-label">관계</div></div>
+        <div class="stat-box"><div class="stat-num" id="statTriples">-</div><div class="stat-label">트리플 (JSON)</div></div>
+      </div>
+    </div>
+
+    <div class="btn-row" style="justify-content:flex-end">
+      <button class="btn btn-primary" onclick="goPhase(2)">Phase 2: 데이터 구축 →</button>
+    </div>
+  </div>
+
+  <!-- ═══════ Phase 2: Ingest ═══════ -->
+  <div class="phase-content" id="phase-2">
+    <div class="phase-title">Phase 2: 데이터 구축</div>
+
+    <div class="two-col stretch">
+      <div>
+        <!-- Step 1: Indexing -->
+        <div class="card" id="stepCard1">
+          <div class="step-card-header">
+            <div class="step-badge" id="stepBadge1">1</div>
+            <h3>인덱싱 (ChromaDB + BM25)</h3>
+            <span class="step-desc">벡터 + 키워드 인덱스</span>
+          </div>
+          <div class="form-group">
+            <label>모드</label>
+            <div class="radio-group">
+              <label><input type="radio" name="indexMode" value="incremental" checked>증분</label>
+              <label><input type="radio" name="indexMode" value="full">전체 재빌드</label>
+            </div>
+          </div>
+          <div class="btn-row">
+            <button class="btn btn-primary" id="btnIndex" onclick="startIndex()">인덱싱 시작</button>
+          </div>
+        </div>
+
+        <!-- Step 2: Graph -->
+        <div class="card" id="stepCard2">
+          <div class="step-card-header">
+            <div class="step-badge" id="stepBadge2">2</div>
+            <h3>트리플 추출 (Neo4j)</h3>
+            <span class="step-desc">엔티티 · 관계 그래프</span>
+          </div>
+          <div class="form-group">
+            <label>추출 모델</label>
+            <select id="graphModel"></select>
+          </div>
+          <div class="form-group">
+            <label>모드</label>
+            <div class="radio-group">
+              <label><input type="radio" name="graphMode" value="incremental" checked>증분</label>
+              <label><input type="radio" name="graphMode" value="full">전체</label>
+              <label><input type="radio" name="graphMode" value="retry">실패만</label>
+            </div>
+          </div>
+          <div class="btn-row">
+            <button class="btn btn-primary" id="btnGraph" onclick="startGraph()">추출 시작</button>
+            <button class="btn btn-outline btn-sm" onclick="loadNeo4j()">Neo4j 적재</button>
+          </div>
+        </div>
+
+        <!-- Task Control -->
+        <div class="card">
+          <div class="step-card-header">
+            <h3>태스크 상태</h3>
+          </div>
+          <div class="task-status-display" id="taskStatusDisplay">
+            <span class="task-icon">⏸</span>
+            <span class="task-text" id="taskStatus">대기 중</span>
+          </div>
+          <div class="progress-bar" id="taskProgress" style="display:none"><div class="progress-fill" id="taskFill" style="width:0%"></div></div>
+          <div class="btn-row">
+            <button class="btn btn-danger btn-sm" onclick="cancelTask()">취소</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Log Viewer -->
+      <div>
+        <div class="card log-card">
+          <div class="log-card-header">
+            <h3>실행 로그</h3>
+            <button class="btn btn-outline btn-sm" onclick="clearLog()">지우기</button>
+          </div>
+          <div class="log-viewer" id="logViewer">
+            <div class="log-empty" id="logEmpty">
+              <span class="log-empty-icon">&#9655;</span>
+              <span class="log-empty-text">인덱싱 또는 추출을 시작하면 로그가 표시됩니다</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="btn-row" style="justify-content:space-between; margin-top:16px;">
+      <button class="btn btn-outline" onclick="goPhase(1)">← Phase 1</button>
+      <button class="btn btn-primary" onclick="goPhase(3)">Phase 3: 검증 →</button>
+    </div>
+  </div>
+
+  <!-- ═══════ Phase 3: Verify ═══════ -->
+  <div class="phase-content" id="phase-3">
+    <div class="phase-title">Phase 3: 검증</div>
+
+    <div class="card">
+      <h3>그래프 통계</h3>
+      <div class="card-grid" id="verifyStats">
+        <div class="stat-box"><div class="stat-num" id="vEntities">-</div><div class="stat-label">엔티티</div></div>
+        <div class="stat-box"><div class="stat-num" id="vRelations">-</div><div class="stat-label">관계</div></div>
+        <div class="stat-box"><div class="stat-num" id="vChunks">-</div><div class="stat-label">연결된 청크</div></div>
+        <div class="stat-box"><div class="stat-num" id="vModel">-</div><div class="stat-label">추출 모델</div></div>
+      </div>
+    </div>
+
+    <!-- 검색 테스트 (전체 너비) -->
+    <div class="card">
+      <h3>검색 테스트</h3>
+      <div style="display:flex; gap:8px; align-items:end;">
+        <div class="form-group" style="flex:1; margin-bottom:0;">
+          <label>질문</label>
+          <input type="text" id="testQuery" placeholder="테스트할 질문 입력..." onkeydown="if(event.key==='Enter')runSearchTest()">
+        </div>
+        <button class="btn btn-primary btn-sm" onclick="runSearchTest()" style="height:36px;">검색 테스트</button>
+      </div>
+      <div id="searchResult" style="margin-top:12px; font-size:12px; display:none;"></div>
+    </div>
+
+    <!-- QA 자동 테스트 (전체 너비) -->
+    <div class="card">
+      <h3>QA 자동 테스트</h3>
+      <p style="font-size:12px; color:var(--text-secondary); margin-bottom:8px;">질문지 기반 자동 테스트 (답변 생성 + 검증)</p>
+      <div style="display:flex; gap:8px; align-items:end;">
+        <div class="form-group" style="width:200px; margin-bottom:0;">
+          <label>답변 모델</label>
+          <select id="qaModel"></select>
+        </div>
+        <div class="form-group" style="width:120px; margin-bottom:0;">
+          <label>질문 수</label>
+          <select id="qaCount">
+            <option value="5" selected>5개 (미리보기)</option>
+            <option value="10">10개</option>
+            <option value="25">25개</option>
+            <option value="50">전체 (50개)</option>
+          </select>
+        </div>
+        <button class="btn btn-primary btn-sm" id="btnQA" onclick="runQATest()" style="height:36px;">테스트 실행</button>
+      </div>
+      <div id="qaProgress" style="display:none; margin-top:8px;">
+        <div class="progress-bar"><div class="progress-fill" id="qaFill" style="width:0%"></div></div>
+        <div class="progress-text" id="qaProgressText">0/0</div>
+      </div>
+      <div id="qaResults" style="margin-top:12px; font-size:13px; color:var(--text-muted);">테스트를 실행하세요</div>
+    </div>
+
+    <div class="btn-row" style="justify-content:space-between; margin-top:16px;">
+      <button class="btn btn-outline" onclick="goPhase(2)">← Phase 2</button>
+      <button class="btn btn-primary" onclick="location.href='/'">Phase 4: 채팅 →</button>
+    </div>
+  </div>
+
+</div>
+
+<script src="/static/js/admin.js?v=1"></script>
+</body>
+</html>

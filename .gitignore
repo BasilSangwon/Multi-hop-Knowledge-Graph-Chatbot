@@ -1,0 +1,61 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Environment
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ChromaDB (regeneratable via ingest)
+data/chroma_db/
+
+# Cache
+data/cache/
+
+# Feedback logs
+data/feedback/
+
+# Benchmark results (regeneratable)
+data/benchmark_results/
+
+# Search logs
+data/search_logs/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Logs
+*.log
+
+# Claude Code
+CLAUDE.md
+.claude/
+
+# Windows null device artifact
+nul
+
+# Backup / Deploy (local only)
+backup/
+remote/
+
+# Misc
+.restart_trigger
+.git_broken/

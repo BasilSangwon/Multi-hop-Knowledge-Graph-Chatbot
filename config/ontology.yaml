@@ -1,0 +1,38 @@
+# 온톨로지 설정 — 도메인별 엔티티 타입 및 관계 타입 정의
+# domain만 바꾸면 relation_extractor 프롬프트가 자동으로 교체됨
+
+domain: mechanical  # mechanical | medical | legal | financial
+
+entity_types:
+  - 기관명
+  - 시스템명
+  - 기술명
+  - 법령명
+  - 금액
+  - 날짜
+  - 제품코드
+  - 모델명
+  - 직책/역할
+  - 장소명
+
+relation_types:
+  - 발주
+  - 연동
+  - 예산
+  - 기한
+  - 준수
+  - 포함
+  - 담당
+  - 구성
+  - 제공
+  - 승인
+  - 계약
+  - 요구
+  - 지원
+  - 연계
+  - 적용
+  - 운영
+  - 관리
+  - 설치
+  - 검토
+  - 소속

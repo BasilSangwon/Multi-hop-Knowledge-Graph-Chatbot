@@ -1,0 +1,37 @@
+# LLM Providers
+openai>=1.40.0          # OpenRouter + 임베딩 API
+google-genai>=1.0.0     # google-generativeai EOL → 신규 SDK
+
+# Vector DB
+chromadb>=0.5.0
+sentence-transformers>=2.2.2
+
+# Search
+rank-bm25>=0.2.2
+
+# Evaluation
+rouge-score>=0.1.2
+numpy>=1.26.0
+
+# Korean NLP (형태소 분석)
+kiwipiepy>=0.18.0
+
+# Utilities
+python-dotenv>=1.0.0
+tiktoken>=0.7.0
+tabulate>=0.9.0
+pyyaml>=6.0.0
+
+# LangChain + Neo4j (Knowledge Graph)
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+langchain-neo4j>=0.3.0
+langchain-openai>=0.3.0
+
+# MCP (Model Context Protocol)
+mcp>=1.0.0
+
+# Server
+fastapi>=0.110.0
+uvicorn>=0.29.0
+jinja2>=3.1.0
