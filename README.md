@@ -308,8 +308,8 @@ flowchart TB
 
 ```bash
 # 1. 클론 및 의존성 설치
-git clone https://github.com/BasilSangwon/Hybrid-RAG-Chatbot.git
-cd Hybrid-RAG-Chatbot
+git clone https://github.com/BasilSangwon/Multi-hop-Knowledge-Graph-Chatbot.git
+cd Multi-hop-Knowledge-Graph-Chatbot
 pip install -r requirements.txt
 
 # 2. 환경변수 설정
