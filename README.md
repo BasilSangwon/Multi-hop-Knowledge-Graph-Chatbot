@@ -132,6 +132,25 @@ chunk_003 (검색 히트) → chunk_002 (prev) + chunk_003 + chunk_004 (next) �
 
 ---
 
+## 데모: Admin 4-Phase 워크플로우
+
+### Phase 1: Setup — 모델 선택 및 연결 상태 확인
+![Admin Setup](assets/demo-admin-setup.png)
+
+### Phase 2: Ingest — ChromaDB 인덱싱 + Neo4j 트리플 추출
+![Admin Ingest](assets/demo-admin-ingest.png)
+
+### Phase 3: Verify — 그래프 통계 + 검색 테스트 + QA 자동 테스트
+![Admin Verify](assets/demo-admin-verify.png)
+
+### 서버 로그 — 3-Way 검색 → RRF → Rerank → Grounding Check 파이프라인
+![Server Log](assets/demo-server-log.png)
+
+### 검증 결과 — RRF 점수 분해 + Cross-encoder Reranking + 실제 답변
+![Verify Result](assets/demo-verify-result.png)
+
+---
+
 ## 정량적 성과
 
 ### 검색 품질 (7가지 시나리오 자동 벤치마크)

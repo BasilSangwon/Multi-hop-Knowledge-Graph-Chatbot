@@ -179,7 +179,7 @@ def upsert_chunks(
 
 
 def get_collection(collection_name: str = "documents") -> chromadb.Collection:
-    """기존 ChromaDB 컬렉션을 가져옵니다."""
+    """ChromaDB 컬렉션을 가져오거나 없으면 생성합니다."""
     client = get_chroma_client()
     ef = get_embedding_function()
-    return client.get_collection(name=collection_name, embedding_function=ef)
+    return client.get_or_create_collection(name=collection_name, embedding_function=ef)
