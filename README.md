@@ -1,11 +1,13 @@
 # Multi-hop Knowledge Graph RAG Chatbot
 
-> **3-Way Hybrid RAG + Neo4j Knowledge Graph**로 수백 페이지 문서를 1초 이내에 정확한 출처와 함께 답변하는 AI 시스템
+> **3-Way Hybrid RAG + Neo4j Knowledge Graph**로 수백 페이지 문서에서 출처와 함께 답을 찾는 챗봇
 
 | 항목 | 내용 |
 |------|------|
 | **기간** | 2025.11 ~ 2026.07 (2인 팀, RAG·지식그래프 설계/구현 담당) |
-| **규모** | Python 8,000+ LOC, 100+ 모듈, 9개 LLM 통합 |
+| **소속** | ㈜테크에이스지엑스 업무로 만들었다 |
+| **규모** | Python 약 8,200줄(파일 58개), LLM 9종 연결 |
+| **이 저장소** | 2026년 4월 초 시점의 공개본이다. 그 뒤 폐쇄망용으로 바꾸면서 벡터 저장소를 pgvector로, 답변 모델을 로컬 모델로 옮겼다. 지금 구조와 평가 수치는 [On-Premise Document AI/RAG Platform](https://flax-receipt-b4c.notion.site/On-Premise-Document-AI-RAG-Platform-36e5cbfd769680648646dee593888f80)에 있다 |
 
 ---
 
@@ -17,11 +19,10 @@
 - **Vector-only RAG**: 엔티티 간 관계 추론 불가 ("빌링시스템의 예산은?" → 2-hop 관계)
 
 ```
-기존:  100p 문서 → 30분 수동 검색 → 정보 누락 위험
-이 시스템:  자연어 질문 → 1초 이내 답변 + 출처 페이지 + 신뢰도
+자연어 질문 → 답변 + 출처 페이지 + 신뢰도
 ```
 
-**핵심 과제**: 정확도와 비용의 균형. GPT-4o 수준 정확도를 유지하면서 쿼리당 비용을 **$0.015 → $0.001 이하**로 최적화.
+**핵심 과제**: 정확도와 비용의 균형. 비싼 모델(GPT-4o), 싼 모델, 로컬 모델을 같은 질문 세트로 비교해 비용을 어디까지 줄일 수 있는지 봤다.
 
 ---
 
@@ -102,7 +103,7 @@ flowchart LR
 | 패턴 매칭 | 날짜, 금액, 전화번호, 제품코드 | Regex |
 | 통계 | 단어 수, 핵심 명사 top-N, 약어 목록 | kiwipiepy 형태소 분석 |
 
-LLM 메타데이터 추출은 청크당 $0.001~0.01 소요. Mechanical 추출은 결정론적(deterministic)이고 무료이며, 검색 품질의 80%를 달성한다.
+LLM 메타데이터 추출은 청크당 $0.001~0.01 소요. Mechanical 추출은 결정론적(deterministic)이고 무료다.
 
 ### 2. ChromaDB Lean + JSON Sidecar 패턴
 
@@ -111,7 +112,7 @@ ChromaDB: 벡터 + 최소 메타데이터 (string/int/float/bool만)
 JSON Sidecar: 중첩 구조, 리스트, 풍부한 메타데이터
 ```
 
-ChromaDB의 메타데이터 타입 제약(nested object 불가)을 JSON Sidecar로 우회. 프로덕션에서는 PostgreSQL + pgvector로 마이그레이션 가능한 구조.
+ChromaDB의 메타데이터 타입 제약(nested object 불가)을 JSON Sidecar로 우회. 이후 버전에서는 PostgreSQL + pgvector로 옮겼다.
 
 ### 3. Sliding Window Context Expansion
 
@@ -151,27 +152,11 @@ chunk_003 (검색 히트) → chunk_002 (prev) + chunk_003 + chunk_004 (next) �
 
 ---
 
-## 정량적 성과
+## 평가 방법
 
-### 검색 품질 (7가지 시나리오 자동 벤치마크)
-
-| 시나리오 | ROUGE-L | LLM Judge (5점) | 쿼리당 비용 |
-|---------|---------|-----------------|------------|
-| Baseline (Mechanical + gpt-4o-mini) | 0.612 | 3.80 | **$0.0023** |
-| Full GPT-4o (LLM Metadata + gpt-4o) | **0.751** | **4.60** | $0.015 |
-| Gemini 2.0 Flash | 0.698 | 4.20 | $0.0008 |
-| 로컬 Qwen3 (vLLM) | 0.685 | 4.10 | **$0.00** |
-
-**비용-정확도 최적 구간**: Baseline만으로 ROUGE-L 0.612, Judge 3.80 달성. Full GPT-4o 대비 정확도 81% 수준을 **비용 1/7**로 확보.
-
-### 시스템 성능
-
-| 지표 | 수치 |
-|------|------|
-| 응답 시간 (평균) | **1~3초** (검색 + LLM 생성) |
-| 문서 인덱싱 비용 | **$0** (Mechanical + 로컬 임베딩) |
-| 캐시 히트 시 응답 | **< 100ms** |
-| QA 테스트 | 51개 (일반 26 + Multi-hop 25), **100% 통과** |
+- `scripts/benchmark.py` 로 메타데이터 추출 방식과 답변 모델 조합을 바꿔 가며 같은 질문을 돌리고 ROUGE, 코사인 유사도, LLM 채점을 비교한다.
+- 질문 세트는 `tests/test_data/qa_pairs.json` 51문항과 `data/multihop_qa.json` 멀티홉 25문항이다.
+- 결과 파일은 이 저장소에 넣지 않았다. 평가 수치와 잰 조건은 이후 버전 기준으로 [On-Premise Document AI/RAG Platform](https://flax-receipt-b4c.notion.site/On-Premise-Document-AI-RAG-Platform-36e5cbfd769680648646dee593888f80) 6장에 적었다.
 
 ---
 
